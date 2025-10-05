@@ -1,0 +1,1021 @@
+model,price,rating,battery,display,camera,RAM (GB),Storage (GB),Processor Brand
+OnePlus 11 5G,54999,89.0,5000 mAh Battery with 100W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 32 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+OnePlus Nord CE 2 Lite 5G,19989,81.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A14 5G,16499,75.0,5000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 13 MP Front Camera,4,64,Exynos
+Motorola Moto G62 5G,14999,81.0,5000 mAh Battery with Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme 10 Pro Plus,24999,82.0,5000 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Samsung Galaxy F23 5G (6GB RAM + 128GB),16999,80.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Snapdragon
+Apple iPhone 14,65999,81.0,3279 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,128,Bionic
+Xiaomi Redmi Note 12 Pro Plus,29999,86.0,4980 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",200 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Nothing Phone 1,26749,85.0,4500 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 50 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+OnePlus Nord 2T 5G,28999,84.0,4500 mAh Battery with 80W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Realme 10 Pro,18999,82.0,5000 mAh Battery with 33W Fast Charging,"6.72 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 2 MP Dual Rear & 16 MP Front Camera,6,128,Snapdragon
+Oppo A78,18999,79.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Dimensity
+Xiaomi Redmi Note 12 Pro 5G,24762,79.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Vivo T1 5G (6GB RAM + 128GB),16990,80.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy S23 Ultra 5G,114990,78.25824800910125,5000 mAh Battery with 45W Fast Charging,"6.8 inches, 1440 x 3088 px, 120 Hz Display with Punch Hole",200 MP Quad Rear & 12 MP Front Camera,8,256,Snapdragon
+Apple iPhone 13,62999,79.0,3240 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,4,128,Bionic
+Vivo Y16,9999,65.0,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+OPPO Reno 9 Pro Plus,45999,86.0,4700 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,16,256,Snapdragon
+OnePlus 10R 5G,32999,86.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Vivo Y22,14499,72.0,5000 mAh Battery with 18W Fast Charging,"6.55 inches, 720 x 1612 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+OnePlus 11R,39999,85.0,5000 mAh Battery with 100W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Vivo V25 Pro 5G,35999,85.0,4830 mAh Battery with 66W Fast Charging,"6.56 inches, 1080 x 2376 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Poco X4 Pro 5G,14999,80.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,64,Snapdragon
+Xiaomi Redmi Note 12,17859,76.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 13 MP Front Camera,4,128,Snapdragon
+Vivo V26 Pro,42990,87.0,4800 mAh Battery with 100W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Samsung Galaxy S20 FE 5G,31239,88.0,4500 mAh Battery with Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",12 MP + 12 MP + 8 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+OnePlus Nord CE 2 Lite 5G (8GB RAM + 128GB),21995,84.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Apple iPhone 14 Pro Max,129990,76.0,4323 mAh Battery with Fast Charging,"6.7 inches, 1290 x 2796 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,128,Bionic
+Vivo V25 5G,27999,83.0,4500 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 50 MP Front Camera,8,128,Dimensity
+OnePlus 11 Pro,69999,78.25824800910125,4500 mAh Battery with 100W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 32 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme 10 Pro (8GB RAM + 128GB),19999,84.0,5000 mAh Battery with 33W Fast Charging,"6.72 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+Poco X5 Pro,20999,81.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Vivo V27,27990,83.0,4700 mAh Battery with 67W Fast Charging,"6.56 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 13 MP + 2 MP Triple Rear & 50 MP Front Camera,8,256,Dimensity
+Apple iPhone 11,38999,73.0,3110 mAh Battery,"6.1 inches, 828 x 1792 px Display with Large Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,4,64,A13
+Samsung Galaxy M53 5G,23790,85.0,5000 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,6,128,Dimensity
+Samsung Galaxy S21 FE 5G,39999,87.0,4500 mAh Battery with 25W Fast Charging,"6.4 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",12 MP + 12 MP + 8 MP Triple Rear & 32 MP Front Camera,8,128,Exynos
+Oppo Reno 8T,29990,87.0,5000 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Samsung Galaxy S22 Ultra 5G,91999,78.25824800910125,5000 mAh Battery with 45W Fast Charging,"6.8 inches, 1440 x 3080 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 40 MP Front Camera,12,256,Snapdragon
+Xiaomi Redmi Note 12 Pro Max 5G,32999,83.0,5200 mAh Battery with 210W Fast Charging,"6.67 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,6,128,Snapdragon
+OPPO Reno 9 5G,28499,83.0,4500 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 2 MP Dual Rear & 32 MP Front Camera,8,256,Snapdragon
+OnePlus Nord CE 3 5G,21999,83.0,5000 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",108 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi Note 11 Pro Plus 5G,19999,83.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Motorola Edge 20 Fusion 5G,18999,87.0,5000 mAh Battery with 30W Fast Charging,"6.67 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Dimensity
+Realme 10 Pro Plus (8GB RAM + 256GB),27999,85.0,5000 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Vivo Y35,18499,80.0,5000 mAh Battery with 44W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy M33 5G,17478,81.0,6000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,6,128,Exynos
+Xiaomi Redmi Note 11,11936,76.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 13 MP Front Camera,4,64,Snapdragon
+Realme C33,8950,64.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 0.3 MP Dual Rear & 5 MP Front Camera,3,32,Unisoc
+Vivo Y16 (4GB RAM + 64GB),12489,68.0,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+Samsung Galaxy A74 5G,42999,78.25824800910125,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A14 5G (6GB RAM + 128GB),18999,79.0,5000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 13 MP Front Camera,6,128,Exynos
+iQOO Neo 7 5G,29999,82.0,5000 mAh Battery with 120W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Jio JioPhone 5G,11990,64.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display",13 MP Rear & 8 MP Front Camera,4,32,Snapdragon
+Motorola Moto G82 5G,18999,83.0,5000 mAh Battery with 30W Fast Charging,"6.6 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme 10,13999,74.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 16 MP Front Camera,4,64,Helio
+Realme 9i 5G,14965,75.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Dimensity
+Apple iPhone 14 Plus,74999,82.0,4325 mAh Battery with Fast Charging,"6.7 inches, 1284 x 2778 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,128,Bionic
+Xiaomi Redmi Note 10S,10999,78.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 13 MP Front Camera,6,64,Helio
+Samsung Galaxy S23 Plus,84990,89.0,4700 mAh Battery with 45W Fast Charging,"6.6 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 12 MP Front Camera,8,256,Snapdragon
+Motorola Moto G32,10499,75.0,5000 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+Xiaomi Redmi Note 13 Pro 5G,17990,78.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Vivo S16,29990,85.0,4600 mAh Battery with 66W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 50 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A23,18499,79.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,6,128,Snapdragon
+Vivo Y22 (6GB RAM + 128GB),16499,75.0,5000 mAh Battery with 18W Fast Charging,"6.55 inches, 720 x 1612 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Helio
+Poco M4 Pro 5G (6GB RAM + 128GB),14999,81.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,6,128,Dimensity
+Vivo S16 Pro,35499,86.0,4600 mAh Battery with 66W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 50 MP Front Camera,8,256,Dimensity
+OnePlus 10 Pro 5G,60999,89.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 8 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 12 Pro Plus (12GB RAM + 256GB),32999,87.0,4980 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",200 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Dimensity
+Samsung Galaxy F23 5G,15999,78.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Snapdragon
+Oppo Find N Fold,99990,78.25824800910125,5000 mAh Battery with 67W Fast Charging,"7.1 inches, 1792 x 1920 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",8,256,Snapdragon
+OPPO A17K,9499,62.0,5000 mAh Battery,"6.56 inches, 720 x 1612 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,3,64,Helio
+Vivo V23 5G (12GB RAM + 256GB),27994,86.0,4200 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Small Notch",64 MP + 8 MP + 2 MP Triple Rear & 50 MP + 8 MP Dual Front Camera,12,256,Dimensity
+iQOO Z6 Lite 5G,13989,75.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Snapdragon
+OnePlus 10T,44999,85.0,4800 mAh Battery with 150W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 10T 5G (6GB RAM +128GB),13999,79.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Dimensity
+Gionee G13 Pro,6190,78.25824800910125,3500 mAh Battery,"6.26 inches, 720 x 1600 px Display with Large Notch",13 MP Dual Rear & 5 MP Front Camera,4,32,Tiger
+Apple iPhone 13 Pro,119900,83.0,3095 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px, 120 Hz Display with Large Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,128,Bionic
+OPPO F22 Pro,27660,83.0,4800 mAh Battery with 67W Fast Charging,"6.58 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A34 5G,24999,75.0,5000 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,6,128,Exynos
+Xiaomi Redmi 10A (4GB RAM + 64GB),8388,66.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,4,64,Helio
+Motorola Moto G72 4G,15999,83.0,5000 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Samsung Galaxy A14 5G (8GB RAM + 128GB),20999,82.0,5000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 13 MP Front Camera,8,128,Exynos
+Realme 9 5G,13999,75.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Dimensity
+Vivo T1 5G (8GB RAM + 128GB),19990,83.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy M13 5G,13999,75.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,6,128,Dimensity
+Motorola Edge 30 5G,22999,83.0,4020 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",50 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A23 5G,22999,79.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,6,128,Snapdragon
+OPPO K10 5G,16999,79.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Dimensity
+Xiaomi Redmi Note 11 (6GB RAM + 128GB),14290,80.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 13 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A73 5G,41999,78.25824800910125,5000 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo Y21 2021,13489,69.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+OnePlus Ace Racing Edition 5G,22990,83.0,5000 mAh Battery with Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Motorola Moto G62 (8GB RAM + 128GB),16499,84.0,5000 mAh Battery with Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Vivo X90 Pro Plus 5G,73999,78.25824800910125,4700 mAh Battery with 80W Fast Charging,"6.78 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50.3 MP Quad Rear & 32 MP Front Camera,12,256,Snapdragon
+Realme C33 (4GB RAM + 64GB),9999,67.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 0.3 MP Dual Rear & 5 MP Front Camera,4,64,Unisoc
+Realme 9i,12499,75.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+OPPO A17,12499,72.0,5000 mAh Battery with Fast Charging,"6.56 inches, 720 x 1612 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+iQOO 11 5G,59999,88.0,5000 mAh Battery with 120W Fast Charging,"6.78 inches, 1440 x 3200 px, 144 Hz Display with Punch Hole",50 MP + 13 MP + 8 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Vivo X Fold 5G,106990,78.25824800910125,4600 mAh Battery with 66W Fast Charging,"8.03 inches, 1916 x 2160 px, 120 Hz Display",Foldable Display,12,256,Snapdragon
+Vivo T1 5G,15990,78.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Snapdragon
+Apple iPhone 14 Pro,119990,75.0,3200 mAh Battery with Fast Charging,"6.1 inches, 1179 x 2556 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,128,Bionic
+Xiaomi Redmi Note 11 Pro Max 5G,19999,83.0,5200 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,6,128,Snapdragon
+Motorola Moto S30 Pro,23990,83.0,4400 mAh Battery with 68W Fast Charging,"6.55 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Realme 10s,12999,80.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Punch Hole",50 MP + 0.3 MP Dual Rear & 8 MP Front Camera,8,128,Dimensity
+OPPO F19 Pro Plus 5G,19990,82.0,4310 mAh Battery with 50W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,8,128,Dimensity
+Xiaomi 13 Pro 5G,58990,78.25824800910125,4820 mAh Battery with 120W Fast Charging,"6.73 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50.3 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo V27 Pro,43999,87.0,5000 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Samsung Galaxy S22 5G,49999,86.0,3700 mAh Battery with 25W Fast Charging,"6.1 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 10 MP Front Camera,8,128,Snapdragon
+Vivo T1 44W (6GB RAM + 128GB),15999,79.0,5000 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+OnePlus 10R 5G (12GB RAM + 256GB),36999,87.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Dimensity
+Tecno Phantom X2,39999,85.0,5160 mAh Battery with 45W Fast Charging,"6.8 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Dimensity
+Apple iPhone 12,51999,74.0,"6.1 inches, 1170 x 2532 px Display with Large Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,Memory Card Not Supported,4,64,Bionic
+Xiaomi Redmi K50i 5G,22999,82.0,5080 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Samsung Galaxy A53 5G,31999,87.0,5000 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,128,Exynos
+Xiaomi Redmi A1,6171,78.25824800910125,5000 mAh Battery with 10W Fast Charging,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,2,32,Helio
+OPPO Reno8 5G,29340,83.0,4500 mAh Battery with 80W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Samsung Galaxy M53 5G (8GB RAM + 128GB),25289,87.0,5000 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,8,128,Dimensity
+iQOO Z6 Pro 5G,21788,78.0,4700 mAh Battery with 66W Fast Charging,"6.44 inches, 1080 x 2404 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Tesla Pi Phone,69999,83.0,5000 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2448 px, 165 Hz Display",50 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,16,512,Octa
+Samsung Galaxy S23,70990,88.0,3900 mAh Battery with 25W Fast Charging,"6.1 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 12 MP Front Camera,8,128,Snapdragon
+Motorola Edge 30 Pro 5G,34999,89.0,4800 mAh Battery with 68W Fast Charging,"6.7 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",50 MP + 50 MP + 2 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+OnePlus Nord 2T (12GB RAM + 256GB),33900,85.0,4500 mAh Battery with 80W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Google Pixel 6A,29999,71.0,4410 mAh Battery with Fast Charging,"6.14 inches, 1080 x 2400 px Display with Punch Hole",12.2 MP + 12 MP Dual Rear & 8 MP Front Camera,6,128,Google
+Infinix Note 12 Pro 5G,18999,84.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",108 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Samsung Galaxy M33 5G (8GB RAM + 128GB),19499,84.0,6000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,8,128,Exynos
+Vivo V23 5G,24994,83.0,4200 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Small Notch",64 MP + 8 MP + 2 MP Triple Rear & 50 MP + 8 MP Dual Front Camera,8,128,Dimensity
+Motorola Moto G42,10999,78.0,5000 mAh Battery with 20W Fast Charging,"6.47 inches, 1080 x 2400 px Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+OnePlus Nord CE 2 Lite 5G (8GB RAM + 256GB),24999,85.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Samsung Galaxy A33 5G,25999,82.0,5000 mAh Battery with 25W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,6,128,Exynos
+Google Pixel 7A,34990,69.0,4410 mAh Battery with Fast Charging,"6.1 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",12.2 MP + 12 MP Dual Rear & 8 MP Front Camera,6,128,Google
+Xiaomi Redmi 11 Prime 5G,13466,74.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Dimensity
+Xiaomi Redmi Note 10 Lite,9999,76.0,5020 mAh Battery with 18W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,4,64,Snapdragon
+Motorola Moto E40,7999,71.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Tiger
+Nothing Phone 1 (8GB RAM + 256GB),28249,86.0,4500 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 50 MP Dual Rear & 16 MP Front Camera,8,256,Snapdragon
+Poco X4 Pro 5G (6GB RAM + 128GB),16499,82.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 256GB),22999,87.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Apple iPhone 11 (128GB),46999,75.0,3110 mAh Battery,"6.1 inches, 828 x 1792 px Display with Large Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,4,128,A13
+Realme C35 (6GB RAM + 128GB),13999,74.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Tiger
+OPPO K10,13490,78.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+iQOO Neo 6 5G,28999,82.0,4700 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+iQOO Z6 5G,15499,78.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Snapdragon
+OPPO Reno 9 Pro 5G,39999,86.0,4500 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 32 MP Front Camera,16,256,Dimensity
+Poco M4 Pro 5G,12999,76.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,4,64,Dimensity
+Jio Phone 3,4499,78.25824800910125,2800 mAh Battery,"5 inches, 720 x 1280 px Display",5 MP Rear & 2 MP Front Camera,2,64,Quad
+OnePlus Clover,14999,69.0,6000 mAh Battery with 18W Fast Charging,"6.52 inches, 720 x 1560 px Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Snapdragon
+Samsung Galaxy F04,8499,68.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+iQOO 7,24990,83.0,4400 mAh Battery with 66W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy M34 5G,16999,84.0,6000 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,128,Exynos
+Xiaomi Redmi 10,9589,71.0,6000 mAh Battery with 18W Fast Charging,"6.7 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Snapdragon
+Apple iPhone 12 Mini,40999,74.0,"5.4 inches, 1080 x 2340 px Display",12 MP + 12 MP Dual Rear & 12 MP Front Camera,Memory Card Not Supported,4,64,Bionic
+Xiaomi Redmi Note 12 (6GB RAM + 128GB),19988,79.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 13 MP Front Camera,6,128,Snapdragon
+Motorola Moto G52,11999,75.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 2460 x 1080 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+Apple iPhone 15 Pro Max,142990,79.0,4352 mAh Battery with 25W Fast Charging,"6.68 inches, 1284 x 2778 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,8,256,Bionic
+Oppo A98,30990,87.0,5000 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Water Drop Notch",108 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+Infinix Zero 5G 2023,19499,85.0,5000 mAh Battery with 33W Fast Charging,"6.78 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Nokia 2780 Flip,4990,78.25824800910125,1450 mAh Battery,"2.7 inches, 240 x 320 px Display",Dual Display,4,,Snapdragon
+Realme C30,5299,78.25824800910125,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Tiger
+OPPO F21 Pro 5G,25969,82.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme 11 Pro,28999,82.0,5000 mAh Battery with 65W Fast Charging,"6.4 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Snapdragon
+Oppo Find N2 5G,94990,78.25824800910125,4520 mAh Battery with 67W Fast Charging,"7.1 inches, 1792 x 1920 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",12,256,Snapdragon
+Realme 9 4G,14999,81.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Cola Phone,14999,74.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 16 MP Front Camera,4,64,Helio
+Apple iPhone 13 Pro Max,129900,84.0,4352 mAh Battery with Fast Charging,"6.7 inches, 1284 x 2778 px, 120 Hz Display with Small Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,128,Bionic
+Oppo Reno 10 Pro Plus,58990,88.0,4700 mAh Battery with 80W Fast Charging,"6.73 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,12,256,Snapdragon
+Vivo X90 5G,41990,88.0,4810 mAh Battery with 120W Fast Charging,"6.78 inches, 1260 x 2800 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 12 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Samsung Galaxy F13,10999,74.0,6000 mAh Battery with 15W Fast Charging,"6.6 inches, 2408 x 1080 px Display with Water Drop Notch",50 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Exynos
+Xiaomi Redmi Note 10S (6GB RAM + 128GB),11999,79.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 13 MP Front Camera,6,128,Helio
+Realme 10 (8GB RAM + 128GB),16999,79.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Helio
+iQOO 9 SE 5G,30990,83.0,4500 mAh Battery with 66W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Infinix Hot 20,17999,75.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP Dual Rear & 8 MP Front Camera,4,64,Dimensity
+Letv Y1 Pro,5499,78.25824800910125,4000 mAh Battery,"6.54 inches, 720 x 1560 px Display with Small Notch",8 MP + Depth Sensor Dual Rear & 5 MP Front Camera,4,32,Tiger
+Xiaomi Redmi Note 13 Pro Max 5G,20499,83.0,5200 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,6,128,Snapdragon
+Realme Narzo 50 Pro 5G,20490,81.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+OPPO A74 5G,15490,77.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Snapdragon
+Apple iPhone 9,29990,61.0,2050 mAh Battery with Fast Charging,"4.7 inches, 750 x 1334 px Display with Large Notch",12 MP Rear & 7 MP Front Camera,3,64,A13
+iQOO Z6 Lite (6GB RAM + 128GB),15499,79.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi Note 11SE,11999,80.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 13 MP Front Camera,6,64,Helio
+Realme Narzo 50,10999,74.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Helio
+Vivo Y75 5G,21990,82.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Vivo V25 (12GB RAM + 256GB),31999,85.0,4500 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 50 MP Front Camera,12,256,Dimensity
+POCO M4 Pro 4G,11999,77.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,64,Helio
+Infinix Zero Ultra,36999,89.0,4500 mAh Battery with 180W Fast Charging,"6.8 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",200 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Dimensity
+Tecno Spark Go 2023,6999,62.0,5000 mAh Battery with 10W Fast Charging,"6.56 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Motorola Moto X40,39999,89.0,4600 mAh Battery with 125W Fast Charging,"6.7 inches, 1080 x 2400 px, 165 Hz Display",50 MP + 50 MP + 12 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy F24 5G,14999,78.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Snapdragon
+Realme 10 5G,14499,79.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 8 MP Front Camera,8,128,Dimensity
+OnePlus Nord 3 5G,27999,84.0,4200 mAh Battery with 120W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 12 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Motorola Moto G82 (8GB RAM + 128GB),20499,86.0,5000 mAh Battery with 30W Fast Charging,"6.6 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+iKall Z19 Pro,8099,60.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 8 MP Front Camera,4,64,Quad
+LeEco S1 Pro,10999,65.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Small Notch",13 MP + Depth Sensor Dual Rear & 5 MP Front Camera,8,128,Tiger
+Realme C2s,3499,63.0,4000 mAh Battery,"6.1 inches, 720 x 1560 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Duoqin F22 Pro,9990,78.25824800910125,2150 mAh Battery,"3.54 inches, 640 x 960 px Display",8 MP Rear & 2 MP Front Camera,4,64,Helio
+Samsung Galaxy M54 5G,34999,85.0,6000 mAh Battery with 25W Fast Charging,"6.67 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",64 MP + 12 MP + 5 MP Triple Rear & 32 MP Front Camera,6,128,Snapdragon
+Nokia N73 5G,46999,78.25824800910125,6000 mAh Battery with 65W Fast Charging,"6.9 inches, 1400 x 3200 px, 120 Hz Display with Punch Hole",200 MP Penta Rear & 32 MP Front Camera,12,256,Snapdragon
+Motorola Edge 30 Fusion 5G,39999,88.0,4400 mAh Battery with 68W Fast Charging,"6.55 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Realme C35,11828,70.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 0.3 MP Triple Rear & 8 MP Front Camera,4,64,Tiger
+OPPO Reno 8 Pro House of Dragon Edition,45999,86.0,4500 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+OnePlus Nord CE 3 Lite 5G,18999,81.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Poco X4 Pro 5G (8GB RAM + 128GB),17999,84.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy M04,8499,66.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+OPPO A77s,17999,76.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A13,14450,75.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,4,64,Octa
+Motorola Edge 30 Ultra,54999,78.25824800910125,4610 mAh Battery with 125W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",200 MP + 50 MP + 12 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+Xiaomi 13 Ultra 5G,71999,78.25824800910125,5000 mAh Battery with 120W Fast Charging,"6.6 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,12,256,Snapdragon
+Motorola Moto G52 (6GB RAM + 128GB),12999,79.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 2460 x 1080 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Poco M4 5G,11499,75.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Dimensity
+Nothing Phone 1 (12GB RAM + 256GB),35999,87.0,4500 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 50 MP Dual Rear & 16 MP Front Camera,12,256,Snapdragon
+Samsung Galaxy A54 5G,34999,76.0,5000 mAh Battery with 25W Fast Charging,"6.4 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 5 MP Triple Rear & 32 MP Front Camera,6,128,Exynos
+Tecno Pova 4,11999,73.0,6000 mAh Battery with 18W Fast Charging,"6.82 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP Dual Rear & 8 MP Front Camera,8,128,Helio
+Xiaomi Redmi Note 12 Pro (8GB RAM + 256GB),27994,82.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Apple iPhone 14 Pro Max (256GB),139990,77.0,4323 mAh Battery with Fast Charging,"6.7 inches, 1290 x 2796 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,256,Bionic
+Vivo V25 Pro (12GB RAM + 256GB),39999,86.0,4830 mAh Battery with 66W Fast Charging,"6.56 inches, 1080 x 2376 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Realme 9 5G (6GB RAM + 128GB),15499,79.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Realme 9 Pro 5G,18999,80.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Lava Blaze 5G,10999,73.0,5000 mAh Battery,"6.5 inches, 1600 x 720 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Dimensity
+Honor X9a,27999,81.0,5100 mAh Battery with 40W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 5 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Google Pixel 7 Pro 5G,81999,78.25824800910125,5000 mAh Battery with 30W Fast Charging,"6.7 inches, 1440 x 3120 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 12 MP Triple Rear & 10.8 MP Front Camera,12,128,Google
+Tecno Pova 3,9999,74.0,7000 mAh Battery with 33W Fast Charging,"6.95 inches, 1080 x 2460 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Vivo V23 Pro 5G,31994,85.0,4300 mAh Battery with 44W Fast Charging,"6.56 inches, 1080 x 2376 px, 90 Hz Display with Small Notch",108 MP + 8 MP + 2 MP Triple Rear & 50 MP + 8 MP Dual Front Camera,8,128,Dimensity
+Samsung Galaxy A04e,9299,65.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Xiaomi Redmi K60,29990,84.0,5500 mAh Battery with 67W Fast Charging,"6.67 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme 9 Pro Plus 5G,25900,78.0,4500 mAh Battery with 60W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Realme 9i 5G (6GB RAM + 128GB),16999,78.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Dimensity
+Motorola Edge 30 5G (8GB RAM + 128GB),24999,85.0,4020 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",50 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 11 (6GB RAM + 64GB),12188,79.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 13 MP Front Camera,6,64,Snapdragon
+Vivo Y02,8999,78.25824800910125,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,3,32,Helio
+POCO C31 (4GB RAM + 64GB),7499,68.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Helio
+Realme Narzo 50 5G,17999,79.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Realme GT Neo 3T,24999,79.0,5000 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+OPPO Reno 8 Pro 5G,45999,86.0,4500 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+OnePlus 10 Pro 5G (12GB RAM + 256GB),65499,78.25824800910125,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 8 MP Triple Rear & 32 MP Front Camera,12,256,Snapdragon
+iQOO 11 Pro 5G,58990,89.0,4700 mAh Battery with 200W Fast Charging,"6.78 inches, 1440 x 3200 px, 144 Hz Display with Punch Hole",50 MP + 50 MP + 13 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Vivo T1x 4G,11999,74.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Snapdragon
+Xiaomi Redmi 10 Power,11999,77.0,6000 mAh Battery with 18W Fast Charging,"6.7 inches, 720 x 1650 px Display with Punch Hole",50 MP + 2 MP Dual Rear & 5 MP Front Camera,8,128,Snapdragon
+OPPO A58,18990,76.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Dimensity
+Vivo T1 44W,14499,77.0,5000 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Snapdragon
+Xiaomi Mix Fold 2 5G,106990,78.25824800910125,4500 mAh Battery with 67W Fast Charging,"8.02 inches, 1914 x 2160 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",12,256,Snapdragon
+Vivo Y16 (3GB RAM + 64GB),10499,66.0,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,64,Helio
+OPPO Reno 8 Z,26990,86.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Vivo Y75 4G,19990,82.0,4050 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 8 MP + 2 MP Triple Rear & 44 MP Front Camera,8,128,Helio
+Xiaomi Redmi Note 12 Explorer,24999,89.0,4300 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",200 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+OPPO A57 4G (4GB RAM + 64 GB),13969,69.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Samsung Galaxy A75 5G,44999,83.0,5000 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo T1 Pro 5G (8GB RAM + 128GB),24999,84.0,4700 mAh Battery with 66W Fast Charging,"6.44 inches, 1080 x 2404 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Google Pixel 7 5G,53100,86.0,4355 mAh Battery with 30W Fast Charging,"6.3 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 12 MP Dual Rear & 10.8 MP Front Camera,8,128,Google
+Xiaomi Redmi Note 11T 5G (6GB RAM + 128GB),16999,81.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,6,128,Dimensity
+OPPO F21s Pro 4G,21899,82.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Apple iPhone 14 (256GB),75999,82.0,3279 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,256,Bionic
+Motorola Moto G73,25999,85.0,5000 mAh Battery with 30W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,8,256,Dimensity
+Nubia Red Magic 8 Pro 5G,46990,84.0,6000 mAh Battery with 80W Fast Charging,"6.8 inches, 1116 x 2480 px, 120 Hz Display",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Motorola Moto G31,9999,75.0,5000 mAh Battery with 20W Fast Charging,"6.47 inches, 1080 x 2400 px Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 13 MP Front Camera,4,64,Helio
+Tecno Phantom X2 Pro,49999,89.0,5160 mAh Battery with 45W Fast Charging,"6.8 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 13 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Infinix Zero 20,17999,87.0,4500 mAh Battery with 45W Fast Charging,"6.7 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",108 MP + 13 MP + 2 MP Triple Rear & 60 MP Front Camera,8,128,Helio
+iQOO Z6 5G (6GB RAM + 128GB),16940,80.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi Note 11 Pro 5G,17990,81.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,64,Snapdragon
+OPPO A1 Pro,20990,84.0,4800 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",108 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy S22 FE 5G,51999,79.0,4200 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",12 MP + 12 MP + 8 MP Triple Rear & 32 MP Front Camera,8,128,Exynos
+Samsung Galaxy S22 Plus 5G,64449,87.0,4500 mAh Battery with 45W Fast Charging,"6.6 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 10 MP Front Camera,8,128,Snapdragon
+Vivo U3x,8990,71.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,6,64,Snapdragon
+Motorola Moto G23,19999,77.0,5000 mAh Battery with 30W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",50 MP + 5 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Helio
+Poco M4 5G (6GB RAM + 128GB),13499,79.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Dimensity
+Tecno Pova 5G,15499,78.0,6000 mAh Battery with 18W Fast Charging,"6.9 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",50 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+POCO C31,6499,65.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Helio
+Apple iPhone XR2,71999,60.0,3060 mAh Battery with Fast Charging,"6.1 inches, 828 x 1792 px Display",12 MP + 5 MP Dual Rear & 7 MP Front Camera,4,64,Apple
+Samsung Galaxy A53 (8GB RAM + 256GB),36499,89.0,5000 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,256,Exynos
+Infinix Note 12 5G,15999,78.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 16 MP Front Camera,6,64,Dimensity
+OPPO Reno7 Pro 5G,31994,87.0,4500 mAh Battery with 65W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+OnePlus Ace 2,34999,84.0,5000 mAh Battery with 100W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Redmi Note 11 Pro 2023,18999,81.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Nothing Phone 2,39990,88.0,4700 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A32 (8GB RAM + 128GB),16499,82.0,5000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,8,128,Helio
+Nokia 2720 V Flip,6199,78.25824800910125,1500 mAh Battery,"2.8 inches, 240 x 320 px Display",Dual Display,,4,Snapdragon
+Google Pixel 6 Pro,54300,89.0,5003 mAh Battery with 30W Fast Charging,"6.71 inches, 1440 x 3120 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 12 MP Triple Rear & 11.1 MP Front Camera,12,128,Google
+Infinix Note 12i (2022),9999,73.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi 11 Prime 5G (6GB RAM + 128GB),15990,77.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,6,128,Dimensity
+Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 128GB),22700,86.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi 12 Pro 5G,50990,89.0,4600 mAh Battery with 120W Fast Charging,"6.73 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Apple iPhone 13 Mini,64900,79.0,2438 mAh Battery with Fast Charging,"5.4 inches, 1080 x 2340 px Display with Large Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,4,128,Bionic
+Tecno Pova 3 (6GB RAM + 128GB),13799,77.0,7000 mAh Battery with 33W Fast Charging,"6.9 inches, 1080 x 2460 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Helio
+Realme C31 (4GB RAM + 64GB),8999,65.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Tiger
+Asus ROG Phone 6 Pro 5G,89999,88.0,6000 mAh Battery with 65W Fast Charging,"6.78 inches, 1080 x 2448 px, 165 Hz Display",50 MP + 13 MP + 5 MP Triple Rear & 12 MP Front Camera,18,512,Snapdragon
+Vivo V23e 5G,21994,84.0,4050 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 8 MP + 2 MP Triple Rear & 44 MP Front Camera,8,128,Dimensity
+Apple iPhone 14 Mini,69990,70.0,3500 mAh Battery with Fast Charging,"5.42 inches, 1080 x 2340 px Display with Punch Hole",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,128,Bionic
+Xiaomi Redmi Note 10T 5G,12999,75.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Dimensity
+iQOO Neo 7 SE 5G,24990,83.0,5000 mAh Battery with 120W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Samsung Galaxy A23 (8GB RAM + 128GB),19990,82.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 12 Pro (8GB RAM + 128GB),26999,82.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Xiaomi Redmi Note 12 Turbo,19999,81.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Infinix Note 12 Pro,16900,83.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Water Drop Notch",108 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Helio
+Infinix Hot 20 (6GB RAM+ 128GB),19999,78.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP Dual Rear & 8 MP Front Camera,6,128,Dimensity
+Apple iPhone 14 Pro Max (1TB),182999,78.0,4323 mAh Battery with Fast Charging,"6.7 inches, 1290 x 2796 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,,Bionic
+Samsung Galaxy M13,12999,75.0,6000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Exynos
+Poco M4 Pro 5G (8GB RAM + 128GB),15999,82.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,8,128,Dimensity
+Xiaomi Redmi Note 10S (8GB RAM + 128GB),13999,82.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 13 MP Front Camera,8,128,Helio
+Realme C11 2021 (4GB RAM + 64GB),7749,61.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,4,64,SC9863A
+Samsung Galaxy A23 5G (8GB RAM + 128GB),24999,81.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,8,128,Snapdragon
+Motorola Edge 30 Ultra (12GB RAM + 256GB),59999,78.25824800910125,4610 mAh Battery with 125W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",200 MP + 50 MP + 12 MP Triple Rear & 60 MP Front Camera,12,256,Snapdragon
+OPPO F21s Pro,25895,82.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi 13 5G,46990,89.0,4500 mAh Battery with 67W Fast Charging,"6.36 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi 10A,7499,64.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,3,32,Helio
+Vivo Y01A,7790,60.0,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Helio
+Xiaomi Redmi K50i (8GB RAM + 256GB),25999,85.0,5080 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Realme C30 (3GB RAM + 32GB),6299,60.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,3,32,Tiger
+Motorola Moto G51 5G,12999,77.0,5000 mAh Battery,"6.8 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 13 MP Front Camera,4,64,Snapdragon
+Xiaomi Redmi 10 (6GB RAM + 128GB),11999,75.0,6000 mAh Battery with 18W Fast Charging,"6.7 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,6,128,Snapdragon
+Xiaomi Mi 11 Lite NE 5G,21890,83.0,4250 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 5 MP Triple Rear & 20 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy Z Flip 3,69999,84.0,3300 mAh Battery with 15W Fast Charging,"6.7 inches, 1080 x 2640 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",8,128,Snapdragon
+Apple iPhone 12 (128GB),55999,75.0,"6.1 inches, 1170 x 2532 px Display with Large Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,Memory Card Not Supported,4,128,Bionic
+OnePlus 10T (16GB RAM + 256GB),55999,87.0,4800 mAh Battery with 150W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,16,256,Snapdragon
+Samsung Galaxy A13 (4GB RAM + 128GB),14999,75.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,4,128,Octa
+OPPO Reno7 5G,25994,85.0,4500 mAh Battery with 65W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Dimensity
+OnePlus 9RT 5G,42999,85.0,4500 mAh Battery with Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 16 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A53 5G (8GB RAM + 128GB),33499,89.0,5000 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Exynos
+Samsung Galaxy S22 Ultra 5G (12GB RAM + 512GB),118999,78.25824800910125,5000 mAh Battery with 45W Fast Charging,"6.8 inches, 1440 x 3080 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 40 MP Front Camera,12,512,Snapdragon
+Motorola Moto G71 5G,16999,80.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+itel S16 Pro,6990,78.25824800910125,4000 mAh Battery,"6.6 inches, 1600 x 720 px Display with Punch Hole",8 MP + 2 MP + 0.3 MP Triple Rear & 8 MP Front Camera,2,32,Quad
+Vivo Y100,29990,82.0,5000 mAh Battery with 66W Fast Charging,"6 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 50 MP + 8 MP Dual Front Camera,8,128,Dimensity
+Samsung Galaxy M13 5G (4GB RAM + 64GB),12944,71.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Dimensity
+POCO X5 GT,29990,84.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Honor X9 5G,16999,80.0,4800 mAh Battery with 66W Fast Charging,"6.81 inches, 1080 x 2388 px Display",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+iQOO 11 (16GB RAM + 256GB),64999,89.0,5000 mAh Battery with 120W Fast Charging,"6.78 inches, 1440 x 3200 px, 144 Hz Display with Punch Hole",50 MP + 13 MP + 8 MP Triple Rear & 16 MP Front Camera,16,256,Snapdragon
+Samsung Galaxy Z Fold 4,154998,78.25824800910125,4400 mAh Battery with 25W Fast Charging,"7.6 inches, 1812 x 2176 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",12,256,Snapdragon
+Royole FlexPai 2,109999,87.0,4450 mAh Battery,"7.8 inches, 1440 x 1920 px Display","Foldable Display, Dual Display",8,128,Snapdragon
+Apple iPhone 14 Plus (256GB),84999,83.0,4325 mAh Battery with Fast Charging,"6.7 inches, 1284 x 2778 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,256,Bionic
+Samsung Galaxy A33 5G (8GB RAM + 128GB),27499,85.0,5000 mAh Battery with 25W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,8,128,Exynos
+Tecno Spark 9,8999,69.0,5000 mAh Battery,"6.6 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",13 MP Dual Rear & 8 MP Front Camera,6,128,Helio
+Google Pixel 6,40480,84.0,4614 mAh Battery with 30W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 12 MP Dual Rear & 8 MP Front Camera,8,128,Google
+Xiaomi Redmi Note 10 Pro (6GB RAM + 128GB),17999,81.0,5020 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy S21 Ultra,105999,78.25824800910125,5000 mAh Battery with 25W Fast Charging,"6.8 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 40 MP Front Camera,12,256,Exynos
+Infinix Hot 20 Play,8999,67.0,6000 mAh Battery with 18W Fast Charging,"6.82 inches, 720 x 1640 px, 90 Hz Display with Punch Hole",13 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Vivo T1x (6GB RAM + 128GB),14999,77.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Snapdragon
+OPPO F23 Pro,19990,82.0,4500 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+iQOO Z6 Pro 5G (8GB RAM + 128GB),23399,80.0,4700 mAh Battery with 66W Fast Charging,"6.44 inches, 1080 x 2404 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A73 5G (8GB RAM + 256GB),41990,78.25824800910125,5000 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,8,256,Snapdragon
+Realme 9 5G SE (8GB RAM + 128GB),22998,82.0,5000 mAh Battery with 30W Fast Charging,"6.6 inches, 1080 x 2412 px, 144 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Poco F4 5G,25999,82.0,4500 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,6,128,Snapdragon
+Infinix Note 12,11700,74.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 2400 x 1080 px Display with Punch Hole",50 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Helio
+Samsung Galaxy A03 Core,6499,78.25824800910125,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Unisoc
+Motorola Moto G60,15999,84.0,6000 mAh Battery with 20W Fast Charging,"6.78 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Snapdragon
+OnePlus 9 Pro,64800,89.0,4500 mAh Battery with 65W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 11S,14590,80.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,64,Helio
+Xiaomi Redmi 9 Activ,7499,68.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+Tecno Camon 19 Pro 5G,21999,82.0,5000 mAh Battery with 33W Fast Charging,"6.8 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Samsung Galaxy A04,11999,71.0,5000 mAh Battery with Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+POCO M4 Pro 4G (6GB RAM + 128GB),12999,79.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+OnePlus Nord N20 5G,20990,81.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Apple iPhone 13 (256GB),72999,79.0,3240 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,4,256,Bionic
+Oppo Find X6 Pro,77990,78.25824800910125,4700 mAh Battery with 120W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,12,256,Snapdragon
+Vivo X90 Pro 5G,56999,78.25824800910125,4870 mAh Battery with 120W Fast Charging,"6.78 inches, 1260 x 2800 px, 120 Hz Display with Punch Hole",50.3 MP + 50 MP + 12 MP Triple Rear & 32 MP Front Camera,8,256,Dimensity
+Motorola Moto G53,21999,79.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px, 120 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,4,128,Snapdragon
+Motorola Moto G22,9499,75.0,5000 mAh Battery with 20W Fast Charging,"6.53 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 16 MP Front Camera,4,64,Helio
+Xiaomi Redmi 9i Sport,7499,66.0,5000 mAh Battery with 10W Fast Charging,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,4,64,Helio
+Jio JioPhone Next,4649,78.25824800910125,3500 mAh Battery,"5.45 inches, 720 x 1440 px Display",13 MP Rear & 8 MP Front Camera,2,32,Qualcomm
+Vivo Y93,18000,62.0,4030 mAh Battery,"6.2 inches, 1520 x 720 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,4,32,Helio
+Xiaomi Redmi K60 Pro,38999,85.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",54 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme C30s,7145,78.25824800910125,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Unisoc
+Vivo Y22s,14990,77.0,5000 mAh Battery with 18W Fast Charging,"6.55 inches, 1612 x 720 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Snapdragon
+OPPO A77,15499,70.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1600 px Display with Water Drop Notch",50 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi 10A Sport,9999,69.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,6,128,Helio
+Poco F4 (12GB RAM + 256GB),29999,86.0,4500 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,12,256,Snapdragon
+Realme 9 4G (8GB RAM + 128GB),15999,84.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi 12T Pro 5G,59990,89.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1220 x 2712 px, 120 Hz Display with Punch Hole",200 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+iQOO 9 5G,34990,84.0,4350 mAh Battery with 120W Fast Charging,"6.56 inches, 1080 x 2376 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 13 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Apple iPhone 12 Mini (128GB),45999,75.0,"5.4 inches, 1080 x 2340 px Display",12 MP + 12 MP Dual Rear & 12 MP Front Camera,Memory Card Not Supported,4,128,Bionic
+Samsung Galaxy S24 Ultra,119990,85.0,5100 mAh Battery with 45W Fast Charging,"6.83 inches, 1200 x 2860 px, 144 Hz Display with Punch Hole",200 MP Quad Rear & 60 MP Front Camera,12,256,Snapdragon
+OPPO Find N Flip,89990,88.0,4300 mAh Battery with 44W Fast Charging,"6.8 inches, 1200 x 2400 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",8,128,Dimensity
+OnePlus 10T (12GB RAM + 256GB),50999,87.0,4800 mAh Battery with 150W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Tecno Spark 9 (4GB RAM + 64GB),7999,65.0,5000 mAh Battery,"6.6 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",13 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Samsung Galaxy S21 FE 5G (8GB RAM + 256GB),43999,88.0,4500 mAh Battery with 25W Fast Charging,"6.4 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",12 MP + 12 MP + 8 MP Triple Rear & 32 MP Front Camera,8,256,Exynos
+Xiaomi Redmi Note 11T 5G (8GB RAM + 128GB),18499,83.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,8,128,Dimensity
+Sony Xperia Pro-I,134999,78.25824800910125,4500 mAh Battery with 30W Fast Charging,"6.5 inches, 1644 x 3840 px, 120 Hz Display",12 MP + 12 MP + 12 MP Triple Rear & 8 MP Front Camera,12,512,Snapdragon
+Vivo V21 Pro,32999,85.0,4300 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Small Notch",64 MP Quad Rear & 44 MP + 8 MP Dual Front Camera,8,128,Snapdragon
+Poco X3,13499,80.0,6000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 20 MP Front Camera,6,64,Snapdragon
+Samsung Galaxy S20 FE,35489,86.0,4500 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",12 MP + 12 MP + 8 MP Triple Rear & 32 MP Front Camera,8,128,Exynos
+Google Pixel 4,20120,78.0,2800 mAh Battery with Fast Charging,"5.7 inches, 1080 x 2280 px Display",16 MP + 12.2 MP Dual Rear & 8 MP + TOF 3D Dual Front Camera,6,64,Snapdragon
+Samsung Galaxy S10 Plus,42999,81.0,4100 mAh Battery with 15W Fast Charging,"6.4 inches, 1440 x 3040 px Display with Punch Hole",16 MP + 12 MP + 12 MP Triple Rear & 10 MP + 8 MP Dual Front Camera,8,128,Exynos
+Nokia 2660 Flip,4649,78.25824800910125,"48 MB RAM, 128 MB inbuilt",1450 mAh Battery,"2.8 inches, 240 x 320 px Display",,,No
+Realme 11 Pro Plus,24999,78.0,4200 mAh Battery with 66W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+OPPO F21 Pro 4G,20999,82.0,4500 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Realme GT 2 5G,28994,84.0,5000 mAh Battery with 65W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy S21,48900,88.0,4000 mAh Battery with 25W Fast Charging,"6.2 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,8,128,Exynos
+Samsung Galaxy A71,22494,86.0,4500 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo Y02s,8990,61.0,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,3,32,Helio
+Letv Y2 Pro,6999,78.25824800910125,4000 mAh Battery,"6.5 inches, 720 x 1560 px Display with Small Notch",13 MP + Depth Sensor + Ultra Wide Triple Rear & 8 MP Front Camera,4,32,Unisoc
+Tecno Spark 8C (4GB RAM + 64GB),8890,63.0,5000 mAh Battery,"6.6 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",13 MP Dual Rear & 8 MP Front Camera,4,64,Unisoc
+iQOO Z6 5G (8GB RAM + 128GB),18498,82.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Vivo T1 Pro,23999,81.0,4700 mAh Battery with 66W Fast Charging,"6.44 inches, 1080 x 2404 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme 9 Pro Plus 5G (8GB RAM + 128GB),22994,81.0,4500 mAh Battery with 60W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Samsung Galaxy A04s,12990,71.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Exynos
+Realme 9i (6GB RAM + 128GB),14999,78.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme 8 5G (8GB RAM + 128GB),18499,80.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+OPPO F19,14990,78.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+OPPO Find N2 Flip,70990,88.0,4300 mAh Battery with 44W Fast Charging,"6.8 inches, 1080 x 2520 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",8,256,Dimensity
+Samsung Galaxy M32 Prime Edition,12120,75.0,6000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,4,64,Helio
+Oukitel WP19,29990,84.0,21000 mAh Battery with 33W Fast Charging,"6.78 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 20 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Helio
+Realme 9 Pro 5G (8GB RAM + 128GB),20999,82.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 10 Lite (6GB RAM + 128GB),11999,80.0,5020 mAh Battery with 18W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A13 5G,17990,73.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Dimensity
+Xiaomi Redmi Note 11 5G,14990,77.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,4,128,Dimensity
+itel P36,6490,78.25824800910125,5000 mAh Battery,"6.5 inches, 1600 x 720 px Display with Water Drop Notch",8 MP + 0.3 MP Dual Rear & 8 MP Front Camera,1,16,Spreadtrum
+Jio JioPhone 2,2999,78.25824800910125,2000 mAh Battery,"2.4 inches, 320 x 240 px Display",2 MP Rear & 0.3 MP Front Camera,,4,Dual
+Realme GT Neo 5,34999,83.0,4600 mAh Battery with 240W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Apple iPhone 15 Ultra,149900,79.0,4700 mAh Battery with Fast Charging,"6.73 inches, 1290 x 2796 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,8,128,Bionic
+Poco C50,6499,78.25824800910125,5000 mAh Battery with 10W Fast Charging,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,2,32,Helio
+Samsung Galaxy Note 30 Ultra 5G,104999,78.25824800910125,4500 mAh Battery with 67W Fast Charging,"6.71 inches, 1440 x 3214 px, 120 Hz Display with Punch Hole",200 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,12,256,Snapdragon
+Realme 9i (4GB RAM + 128GB),13999,75.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Snapdragon
+Xiaomi Redmi Note 11T 5G,16999,79.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 16 MP Front Camera,6,64,Dimensity
+Vivo X80 Pro 5G,79999,78.25824800910125,4700 mAh Battery with 80W Fast Charging,"6.78 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 32 MP Front Camera,12,256,Snapdragon
+OPPO Reno 6 Pro 5G,36760,87.0,4500 mAh Battery with 65W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,12,256,Dimensity
+Xiaomi Mi 11i 5G,23499,81.0,5160 mAh Battery with 67W Fast Charging,"6.67 inches, 2400 x 1080 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Asus ROG Phone 7,75990,87.0,6000 mAh Battery with 120W Fast Charging,"6.8 inches, 1080 x 2448 px, 165 Hz Display",64 MP + 16 MP + 8 MP Triple Rear & 32 MP Front Camera,18,256,Snapdragon
+Oppo A77 5G,21990,76.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Snapdragon
+Realme 9 5G SE,18999,80.0,5000 mAh Battery with 30W Fast Charging,"6.6 inches, 1080 x 2412 px, 144 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A03,7249,66.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1560 px Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 5 MP Front Camera,3,32,Unisoc
+OnePlus Nord N200,16990,75.0,5000 mAh Battery with 18W Fast Charging,"6.49 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+Xiaomi Mi 11X,23890,80.0,4520 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 5 MP Triple Rear & 20 MP Front Camera,6,128,Snapdragon
+OPPO Reno 6,26380,83.0,4300 mAh Battery with 65W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Realme X50 Pro 5G (12GB RAM + 256GB),27999,87.0,4200 mAh Battery with 65W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Dual Punch Hole",64 MP Quad Rear & 32 MP + 8 MP Dual Front Camera,12,256,Snapdragon
+Xiaomi Redmi 10A (6GB RAM + 128GB),10850,70.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,6,128,Helio
+Redmi Note 12 Pro Speed Edition,19999,81.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Apple iPhone 14 Pro (256GB),129990,76.0,3200 mAh Battery with Fast Charging,"6.1 inches, 1179 x 2556 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,256,Bionic
+Motorola Moto G72,19990,81.0,5000 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Motorola Moto X30 Pro,41990,78.25824800910125,4450 mAh Battery with 125W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",200 MP + 50 MP + 12 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+Xiaomi 12S Ultra,69990,78.25824800910125,4860 mAh Battery with 67W Fast Charging,"6.73 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 48 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Honor 70 5G,39990,88.0,4800 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",54 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,12,512,Snapdragon
+OnePlus 10 Pro 5G (12GB RAM + 512GB),74999,78.25824800910125,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 8 MP Triple Rear & 32 MP Front Camera,12,512,Snapdragon
+Vivo V23 Pro 5G (12GB RAM + 256GB),36994,87.0,4300 mAh Battery with 44W Fast Charging,"6.56 inches, 1080 x 2376 px, 90 Hz Display with Small Notch",108 MP + 8 MP + 2 MP Triple Rear & 50 MP + 8 MP Dual Front Camera,12,256,Dimensity
+OPPO A55 4G (6GB RAM + 128GB),14700,76.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 720 x 1600 px Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Xiaomi Mi 11T Pro 5G,34990,86.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 5 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Nokia X50 5G,34999,76.0,6000 mAh Battery with 33W Fast Charging,"6.81 inches, 1080 x 2400 px Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,6,64,Snapdragon
+Xiaomi Redmi Note 10,13990,75.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,4,64,Snapdragon
+Vertu Signature Touch,650000,62.0,2275 mAh Battery,"4.7 inches, 1080 x 1920 px Display",13 MP Rear & 2.1 MP Front Camera,2,64,Snapdragon
+Samsung Galaxy M32 Prime Edition (6GB RAM + 128GB),14859,79.0,6000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,6,128,Helio
+Tecno Camon 19 Pro Mondrian Edition,17999,84.0,5000 mAh Battery with 33W Fast Charging,"6.8 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",64 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Helio
+Poco F5,34990,85.0,4700 mAh Battery with 67W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+BLU F91 5G,14990,85.0,5000 mAh Battery with Fast Charging,"6.8 inches, 1080 x 2460 px Display",48 MP Quad Rear & 16 MP Front Camera,8,128,Dimensity
+OPPO A16e,8999,65.0,4230 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,3,32,Helio
+Motorola Moto E32,8999,71.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi Note 11S (8GB RAM + 128GB),15824,84.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,8,128,Helio
+Apple iPhone SE 3 2022,43900,78.25824800910125,"4.7 inches, 750 x 1334 px Display",12 MP Rear & 7 MP Front Camera,Memory Card Not Supported,,64,Bionic
+Samsung Galaxy A52 (8GB RAM + 128GB),22494,86.0,4500 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Poco X3 Pro,19650,82.0,5160 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP Quad Rear & 20 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi 9A,6999,61.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,2,32,Helio
+Samsung Galaxy A32,16499,80.0,5000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,6,128,Helio
+Motorola Moto G13,15999,75.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Helio
+Asus ROG Phone 6 Batman Edition,72999,88.0,6000 mAh Battery with 65W Fast Charging,"6.78 inches, 1080 x 2448 px, 165 Hz Display",50 MP + 13 MP + 5 MP Triple Rear & 12 MP Front Camera,16,256,Dimensity
+Xiaomi Redmi Note 12 Pro Plus (6GB RAM + 128GB),26999,84.0,4980 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",200 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Infinix Smart 6 HD,6999,78.25824800910125,5000 mAh Battery,"6.6 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,2,32,Helio
+Apple iPhone 15 Pro,130990,75.0,"6.06 inches, 1170 x 2532 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,Memory Card Not Supported,8,128,Bionic
+Realme C35 (4GB RAM + 128GB),12787,71.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Tiger
+Infinix Hot 12,9999,72.0,6000 mAh Battery with 18W Fast Charging,"6.82 inches, 720 x 1640 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Vivo X80 5G,54999,86.0,4500 mAh Battery with 80W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 12 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Vivo Y53s,15490,79.0,5000 mAh Battery with 19W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Tecno Phantom X,25999,84.0,4700 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2340 px, 90 Hz Display with Punch Hole",50 MP + 13 MP + 8 MP Triple Rear & 48 MP + 8 MP Dual Front Camera,8,256,Helio
+Samsung Galaxy M04 (4GB RAM + 128GB),9499,68.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Helio
+Redmi 12C,7999,70.0,5000 mAh Battery,"6.71 inches, 720 x 1650 px Display with Water Drop Notch",50 MP + Depth Sensor Dual Rear & 5 MP Front Camera,4,64,Helio
+Asus ZenFone 9,63990,86.0,4300 mAh Battery with 30W Fast Charging,"5.9 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 12 MP Dual Rear & 12 MP Front Camera,8,128,Snapdragon
+Sony Xperia L5 5G,15990,73.0,4000 mAh Battery with Fast Charging,"6.2 inches, 720 x 1680 px Display",13 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+iQOO 9 SE 5G (12GB RAM + 256GB),34949,85.0,4500 mAh Battery with 66W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Tecno Spark 8 Pro,8799,72.0,5000 mAh Battery with 33W Fast Charging,"6.8 inches, 1080 x 2460 px Display with Punch Hole",48 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi 10 Prime,12390,74.0,6000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 8 MP Front Camera,4,64,Helio
+Samsung Galaxy F22,11499,73.0,6000 mAh Battery,"6.4 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",48 MP Quad Rear & 13 MP Front Camera,4,64,Helio
+Xiaomi Mi Mix Alpha,199990,78.25824800910125,4050 mAh Battery with 40W Fast Charging,"7.92 inches, 2088 x 2250 px Display",108 MP + 20 MP + 12 MP Triple Rear Camera,12,512,Snapdragon
+OPPO Reno 10 Pro,42990,86.0,5000 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 32 MP Front Camera,16,256,Dimensity
+Nubia Z50,34999,82.0,5000 mAh Battery with 80W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",64 MP + 50 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy F13 (4GB RAM + 128GB),11999,75.0,6000 mAh Battery with 15W Fast Charging,"6.6 inches, 2408 x 1080 px Display with Water Drop Notch",50 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Exynos
+Nokia G11 Plus,10499,70.0,5000 mAh Battery with 10W Fast Charging,"6.52 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Unisoc
+Infinix Hot 12 Play,8910,66.0,6000 mAh Battery with 18W Fast Charging,"6.82 inches, 1640 x 720 px, 90 Hz Display with Punch Hole",13 MP Dual Rear & 8 MP Front Camera,4,64,Tiger
+Vivo T2 5G,24990,85.0,4700 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+OPPO Reno7 Z 5G,17999,84.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Mi 11 Lite NE 5G (8GB RAM + 128GB),22999,86.0,4250 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 5 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Realme Narzo 50i,6490,78.25824800910125,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Unisoc
+Infinix Zero X Pro,21990,85.0,4500 mAh Battery with 45W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 8 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Nokia 110 4G,1762,78.25824800910125,1020 mAh Battery,"1.8 inches, 120 x 160 px Display",0.3 MP Rear Camera,,,No
+Samsung Galaxy M32,12364,76.0,6000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,4,64,Helio
+Samsung Galaxy A82 5G,39990,86.0,4500 mAh Battery with 25W Fast Charging,"6.71 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 5 MP Triple Rear & 10 MP Front Camera,6,128,Snapdragon
+Xiaomi Poco F1,11999,77.0,4000 mAh Battery with Fast Charging,"6.18 inches, 1080 x 2246 px Display with Large Notch",12 MP + 5 MP Dual Rear & 20 MP Front Camera,6,64,Snapdragon
+Vivo Y25,7499,78.25824800910125,1900 mAh Battery,"4.5 inches, 480 x 854 px Display",5 MP Rear & 2 MP Front Camera,1,16,Helio
+Lyf Earth 1,3990,60.0,3500 mAh Battery,"5.5 inches, 1080 x 1920 px Display",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,32,Snapdragon
+Motorola Moto E13,10499,65.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Punch Hole",13 MP Rear & 5 MP Front Camera,2,64,Tiger
+Tecno Pop 6 Pro,6299,78.25824800910125,5000 mAh Battery,"6.56 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,2,32,Helio
+Itel A24 Pro,5990,78.25824800910125,3020 mAh Battery,"5 inches, 854 x 480 px Display",2 MP Rear & 0.3 MP Front Camera,2,32,Unisoc
+Vivo X Fold Plus,113990,78.25824800910125,4730 mAh Battery with 80W Fast Charging,"8.03 inches, 1916 x 2160 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",12,256,Snapdragon
+Huawei Mate 50 RS Porsche Design,239999,81.0,4700 mAh Battery with 66W Fast Charging,"6.74 inches, 1212 x 2616 px, 120 Hz Display",50 MP + 48 MP + 13 MP Triple Rear & 13 MP Front Camera,,512,Snapdragon
+Samsung Galaxy F63,21999,84.0,7000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,128,Dimensity
+iQOO Z6 4G (6GB RAM + 128GB),15999,80.0,5000 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Nokia 8000 4G,6899,78.25824800910125,1500 mAh Battery,"2.8 inches, 240 x 320 px Display",2 MP Rear Camera,,4,Snapdragon
+Sony Xperia 5 II,69990,86.0,4000 mAh Battery with 21W Fast Charging,"6.1 inches, 1080 x 2520 px, 120 Hz Display",12 MP + 12 MP + 12 MP Triple Rear & 8 MP Front Camera,8,128,Snapdragon
+Vivo Y3 (4GB RAM + 128GB),12990,71.0,5000 mAh Battery with Fast Charging,"6.35 inches, 720 x 1544 px Display with Water Drop Notch",13 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Helio
+Sony Xperia 1 IV (12GB RAM + 512GB),92980,78.25824800910125,5000 mAh Battery with 30W Fast Charging,"6.5 inches, 1644 x 3840 px, 120 Hz Display",12 MP Quad Rear & 12 MP Front Camera,12,512,Snapdragon
+Tecno Pova 4 Pro,15999,74.0,6000 mAh Battery with 45W Fast Charging,"6.66 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP Dual Rear & 8 MP Front Camera,8,256,Helio
+Huawei Nova 10 SE,23999,84.0,4500 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2160 px, 90 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Sanpdragon
+Vivo T1x (4GB RAM + 128GB),12999,75.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,128,Snapdragon
+Nubia Red Magic 7S Pro,60990,86.0,5000 mAh Battery with 135W Fast Charging,"6.8 inches, 1080 x 2400 px, 120 Hz Display",64 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,12,256,Snapdragon
+Motorola Moto E32s (4GB RAM + 64GB),8859,67.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",16 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+iQOO Neo 6 5G (12GB RAM + 256GB),33749,84.0,4700 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Samsung Galaxy A15,15990,63.0,5000 mAh Battery with Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",48 MP + 8 MP + 5 MP Triple Rear & 8 MP Front Camera,6,64,Octa
+POCO X4 GT 5G,24990,84.0,5080 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Realme Narzo 50 5G (4GB RAM + 128GB),14999,76.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Dimensity
+Vivo Y77 5G,17990,76.0,4500 mAh Battery with 80W Fast Charging,"6.64 inches, 1080 x 2388 px, 120 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Dimensity
+Honor 60 SE 5G,24990,75.0,4300 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Xiaomi Redmi 11 Prime,11600,74.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Realme C31,8299,62.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Tiger
+Motorola Moto G31 (6GB RAM+ 128GB),11999,78.0,5000 mAh Battery with 20W Fast Charging,"6.47 inches, 1080 x 2400 px Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 13 MP Front Camera,6,128,Helio
+Samsung Galaxy Z Flip 4 5G,89999,88.0,3700 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2640 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",8,128,Snapdragon
+OnePlus 6 (8GB RAM + 128GB),27999,77.0,3300 mAh Battery,"6.28 inches, 1080 x 2280 px Display",20 MP + 16 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+Google Pixel 2 XL,15990,69.0,3520 mAh Battery with Fast Charging,"6 inches, 1440 x 2880 px Display",12.2 MP Rear & 8 MP Front Camera,4,128,Snapdragon
+Xiaomi Redmi A1 Plus,7289,60.0,5000 mAh Battery with 10W Fast Charging,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP + 0.3 MP Dual Rear & 5 MP Front Camera,2,32,Helio
+Honor 70 5G (8GB RAM + 256GB),30990,86.0,4800 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",54 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Realme Narzo 50 (6GB RAM + 128GB),15499,77.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Vivo Y15s,8499,66.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,32,Helio
+Samsung Galaxy M32 (6GB RAM + 128GB),14490,80.0,6000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,6,128,Helio
+Samsung Galaxy F42 5G,15490,80.0,5000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",64 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Dimensity
+Realme Q5 5G,14990,78.0,5000 mAh Battery with 60W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+POCO M3 Pro 5G,15999,75.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Dimensity
+Google Pixel 5,36000,82.0,4080 mAh Battery with 18W Fast Charging,"6 inches, 1080 x 2340 px, 90 Hz Display with Punch Hole",16 MP + 12.2 MP Dual Rear & 8 MP Front Camera,8,128,Snapdragon
+OnePlus 12 Pro,69999,78.25824800910125,4800 mAh Battery with 150W Fast Charging,"6.73 inches, 1440 x 3412 px, 144 Hz Display with Punch Hole",108 MP + 50 MP + 48 MP Triple Rear & 32 MP Front Camera,12,256,Snapdragon
+Xiaomi Redmi Note 12 Discovery Edition,26990,86.0,4300 mAh Battery with 210W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",200 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Samsung Galaxy M13 (4GB RAM + 64GB),10630,71.0,6000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Exynos
+Oppo Reno 8 Pro (8GB RAM + 256GB),42990,85.0,4500 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Dimensity
+Vivo Y78 5G,24990,77.0,4500 mAh Battery with Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+iQOO Z6 4G,14489,77.0,5000 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Snapdragon
+OPPO A76,16490,73.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px, 90 Hz Display with Punch Hole",13 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Snapdragon
+Realme 9 Pro Plus 5G (8GB RAM + 256GB),24494,82.0,4500 mAh Battery with 60W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Vivo Y01,7999,61.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Helio
+Motorola Moto Edge S30 5G,23990,85.0,5000 mAh Battery with 33W Fast Charging,"6.8 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",108 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme GT 2 Pro 5G,49959,89.0,5000 mAh Battery with 65W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Apple iPhone 13 Pro (256GB),129900,83.0,3095 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px, 120 Hz Display with Large Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,256,Bionic
+Vivo Y73 2021,19990,80.0,4000 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Water Drop Notch",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Samsung Galaxy F14,14990,67.0,5000 mAh Battery with 25W Fast Charging,"6.62 inches, 2408 x 1080 px Display with Punch Hole",50 MP + 5 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Octa
+Vivo V20,23269,85.0,4000 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 44 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 9 Pro,13999,75.0,5020 mAh Battery with 18W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,4,64,Snapdragon
+Samsung Guru Music 2 Dual Sim,1949,78.25824800910125,800 mAh Battery,"2 inches, 128 x 160 px Display",No Rear Camera,,,No
+Itel MagicX Pro,2799,78.25824800910125,2500 mAh Battery,"2.4 inches, 320 x 240 px Display",0.3 MP Rear Camera,,,1
+OnePlus 10R Prime Edition,35389,85.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Google Pixel 6 Pro (12GB RAM + 256GB),79700,78.25824800910125,5003 mAh Battery with 30W Fast Charging,"6.71 inches, 1440 x 3120 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 12 MP Triple Rear & 11.1 MP Front Camera,12,256,Google
+Nokia C31,9499,62.0,5050 mAh Battery with 10W Fast Charging,"6.74 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Unisoc
+Infinix Hot 12 Pro (8GB RAM+ 128GB),12340,76.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",50 MP + Depth Sensor Dual Rear & 8 MP Front Camera,8,128,Tiger
+Poco M5,10799,74.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi 10C (4GB RAM + 128GB),14990,73.0,6000 mAh Battery with 18W Fast Charging,"6.7 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Snapdragon
+ZTE Axon 40 Ultra 5G,61990,89.0,5000 mAh Battery with 65W Fast Charging,"6.8 inches, 1116 x 2480 px, 120 Hz Display",64 MP + 64 MP + 64 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi 12 Pro 5G (12GB RAM + 256GB),51880,78.25824800910125,4600 mAh Battery with 120W Fast Charging,"6.73 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,12,256,Snapdragon
+OPPO K10 (8GB RAM + 128GB),16990,80.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Huawei Nova 9 SE,19990,84.0,4000 mAh Battery with 66W Fast Charging,"6.78 inches, 1080 x 2388 px, 90 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy S22 5G (8GB RAM + 256GB),57999,87.0,3700 mAh Battery with 25W Fast Charging,"6.1 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 10 MP Front Camera,8,256,Snapdragon
+Lenovo Legion Y90,46990,87.0,5600 mAh Battery with 68W Fast Charging,"6.92 inches, 1080 x 2460 px, 144 Hz Display",64 MP + 13 MP Dual Rear & 16 MP Front Camera,12,256,Snapdragon
+Vivo Y55 5G,20990,77.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Dimensity
+Nokia X100 5G,17990,82.0,4470 mAh Battery with 18W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme 8s 5G (8GB RAM + 128GB),17499,82.0,5000 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Realme 8s 5G,17999,80.0,5000 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Nokia X60 Pro 5G,49990,78.25824800910125,6000 mAh Battery with 44W Fast Charging,"6.51 inches, 1080 x 2408 px, 144 Hz Display with Punch Hole",200 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+itel Magic 2 4G,2399,78.25824800910125,"64 MB RAM, 128 MB inbuilt",1900 mAh Battery,"2.4 inches, 240 x 320 px Display",,,No
+Poco X5,14999,74.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Snapdragon
+Xiaomi Redmi Note 10 Pro Max (6GB RAM + 128GB),19980,82.0,5020 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+iQOO 7 (12GB RAM + 256GB),35990,85.0,4400 mAh Battery with 66W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Realme 8,15999,78.0,5000 mAh Battery with 30W Fast Charging,"6.4 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,4,128,Helio
+Samsung Galaxy S20,41999,88.0,4000 mAh Battery with 25W Fast Charging,"6.2 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,8,128,Exynos
+Xiaomi Redmi K60E,25999,83.0,5500 mAh Battery with 67W Fast Charging,"6.67 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Dimensity
+Motorola Moto E32s,7990,65.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",16 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,3,32,Helio
+OnePlus Nord 3T 5G,29990,84.0,4500 mAh Battery with 80W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+OPPO F23 Pro Plus 5G,27990,83.0,4500 mAh Battery with 65W Fast Charging,"6.43 inches, 1080 x 2460 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 16 MP Front Camera,8,128,Snapdragon
+Poco F5 Pro,29999,84.0,5500 mAh Battery with 67W Fast Charging,"6.67 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+OPPO A16e (4GB RAM + 64GB),8999,68.0,4230 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,4,64,Helio
+POCO M4 Pro 4G (8GB RAM + 128GB),13999,81.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Realme Narzo 50A,11499,71.0,6000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Asus ROG Phone 5s 5G,39999,87.0,6000 mAh Battery with 65W Fast Charging,"6.78 inches, 1080 x 2448 px, 144 Hz Display",64 MP + 13 MP + 5 MP Triple Rear & 24 MP Front Camera,8,128,Snapdragon
+Realme GT Master Edition 5G,27999,84.0,4300 mAh Battery with 65W Fast Charging,"6.43 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A32 5G,24499,79.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",48 MP Quad Rear & 13 MP Front Camera,6,128,Dimensity
+Nubia Red Magic 8 Pro Plus,60999,86.0,5000 mAh Battery with 165W Fast Charging,"6.8 inches, 1116 x 2480 px, 120 Hz Display",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Samsung Galaxy Z Fold 3,110999,89.0,4400 mAh Battery with 25W Fast Charging,"7.6 inches, 1768 x 2208 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",12,256,Snapdragon
+LG Wing 5G,54999,89.0,4000 mAh Battery with Fast Charging,"6.8 inches, 1080 x 2460 px Display",Dual Display,8,128,Snapdragon
+Xiaomi Redmi Note 9 Pro Max,16490,80.0,5020 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,64,Snapdragon
+Samsung Galaxy A52,24990,83.0,4500 mAh Battery with 25W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,128,Snapdragon
+Nokia 105 (2019),1299,78.25824800910125,800 mAh Battery,"1.77 inches, 120 x 160 px Display",No Rear Camera,,,No
+Vivo Y71,25000,78.25824800910125,3360 mAh Battery,"6 inches, 720 x 1440 px Display",13 MP Rear & 5 MP Front Camera,3,16,Snapdragon
+Lyf C459,1999,78.25824800910125,2000 mAh Battery,"4.5 inches, 480 x 854 px Display",5 MP Rear & 2 MP Front Camera,1,8,Snapdragon
+Samsung Galaxy A04e (3GB RAM + 64GB),9950,66.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,64,Helio
+Oppo A56s,12999,75.0,5000 mAh Battery,"6.56 inches, 720 x 1612 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Dimensity
+Oppo Reno 8T 4G,19999,83.0,5000 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Helio
+OPPO Reno 10,32999,84.0,5000 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Nokia G60,28498,81.0,4500 mAh Battery with 20W Fast Charging,"6.58 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",50 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Snapdragon
+OPPO A77 (4GB RAM + 128 GB),15998,71.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1600 px Display with Water Drop Notch",50 MP Dual Rear & 8 MP Front Camera,4,128,Helio
+Nokia 8210 4G,3749,78.25824800910125,"48 MB RAM, 128 MB inbuilt",1450 mAh Battery,"2.8 inches, 240 x 320 px Display",,,No
+Motorola Edge 40 Pro 5G,59990,89.0,4800 mAh Battery with 125W Fast Charging,"6.7 inches, 1080 x 2460 px, 165 Hz Display with Punch Hole",50 MP + 50 MP + 12 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+Oppo K10x 5G,16990,78.0,5000 mAh Battery with 67W Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+iQOO Z6 Pro 5G (12GB RAM + 256GB),27999,82.0,4700 mAh Battery with 66W Fast Charging,"6.44 inches, 1080 x 2404 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Nokia G21 (6GB RAM + 128GB),13499,75.0,5050 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Unisoc
+Samsung Galaxy A13 (6GB RAM + 128GB),16499,78.0,5000 mAh Battery with 25W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,6,128,Octa
+OPPO A16K (4GB RAM + 64GB),10999,66.0,4230 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,4,64,Helio
+Xiaomi Redmi 10C,13990,71.0,6000 mAh Battery with 18W Fast Charging,"6.7 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Snapdragon
+Tecno Spark 9 Pro,9999,74.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2460 px, 90 Hz Display with Water Drop Notch",48 MP + 2 MP + 2 MP Triple Rear & 32 MP Front Camera,4,64,Helio
+Realme GT Neo 3 5G,31994,83.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Xiaomi 11i HyperCharge 5G,24820,83.0,4500 mAh Battery with 120W Fast Charging,"6.67 inches, 2400 x 1080 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+iQOO Neo 6 SE 5G,22990,83.0,4700 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+iQOO 9 Pro 5G,59990,88.0,4700 mAh Battery with 120W Fast Charging,"6.78 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 16 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Realme Narzo 50i (4GB RAM + 64GB),8999,62.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,4,64,Unisoc
+Xiaomi Redmi 9 Activ (6GB RAM + 128GB),10499,72.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,6,128,Helio
+Jio JioPhone Next (3GB RAM + 32GB),7499,78.25824800910125,3000 mAh Battery,"5.5 inches, 720 x 1440 px Display",13 MP Rear & 8 MP Front Camera,3,32,Qualcomm
+Xiaomi Redmi Note 8 2021,9990,75.0,4000 mAh Battery with 18W Fast Charging,"6.3 inches, 1080 x 2340 px Display with Water Drop Notch",48 MP Quad Rear & 13 MP Front Camera,4,64,Helio
+Xiaomi Redmi Note 10 5G,12490,76.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Dimensity
+Vivo Y20G,13990,69.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Samsung Galaxy A22 5G,17990,79.0,5000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",48 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Dimensity
+Vivo V21,24999,83.0,4000 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 44 MP Front Camera,8,128,Dimensity
+Realme 7 Pro (8GB RAM + 128GB),21999,85.0,4500 mAh Battery with 65W Fast Charging,"6.4 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+OnePlus Nord Lite,19999,77.0,4300 mAh Battery with 30W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 16 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy S20 Ultra 5G,99999,78.25824800910125,5000 mAh Battery with 45W Fast Charging,"6.9 inches, 1440 x 3200 px Display with Punch Hole",108 MP Quad Rear & 40 MP Front Camera,12,128,Exynos
+Apple iPhone 11 Pro Max,109900,77.0,3500 mAh Battery with 18W Fast Charging,"6.5 inches, 1242 x 2688 px Display with Large Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,4,64,A13
+Apple iPhone 7s,52990,78.25824800910125,2230 mAh Battery,"4.7 inches, 750 x 1334 px Display",13 MP Rear & 7 MP Front Camera,3,32,Fusion
+Namotel Achhe Din,99,78.25824800910125,"4 inches, 720 x 1280 px Display",2 MP Rear & 0.3 MP Front Camera,Android v5.0 (Lollipop),,,1
+Sony Xperia Ace IV,19990,80.0,5000 mAh Battery with 33W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display",50 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A04e (4GB RAM + 128GB),11499,69.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Helio
+Eunity U1 5605N,699,78.25824800910125,"32 MB RAM, 32 MB inbuilt",3000 mAh Battery,"1.8 inches, 128 x 160 px Display",,,No
+Xiaomi Redmi Note 12 4G,13999,75.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 13 MP Front Camera,4,64,Helio
+Oukitel WP21,22990,82.0,9800 mAh Battery with 66W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display",Dual Display,12,256,Helio
+Vivo V28,28990,84.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",108 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Poco F4 5G (8GB RAM + 128GB),27999,85.0,4500 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 11T Pro 5G,19990,82.0,5080 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Realme Narzo 50 Pro 5G (8GB RAM + 128GB),22999,83.0,5000 mAh Battery with 33W Fast Charging,"6.4 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Vivo T1 44W (8GB RAM + 128GB),17999,82.0,5000 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 11S (6GB RAM + 128GB),15499,81.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,128,Helio
+Lava Agni 5G,17990,84.0,5000 mAh Battery with 30W Fast Charging,"6.78 inches, 1080 x 2460 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,8,128,Dimensity
+Realme 8i (6GB RAM + 128GB),13999,77.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+OPPO A55 4G,13499,73.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 720 x 1600 px Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Helio
+POCO M3 Pro 5G (6GB RAM + 128GB),14799,79.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Dimensity
+Realme C21Y,6999,62.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Unisoc
+OPPO A16,11999,69.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Vivo V21 5G,23994,85.0,4000 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 44 MP Front Camera,8,128,Dimensity
+Nokia 225 4G,3589,78.25824800910125,1150 mAh Battery,"2.4 inches, 240 x 320 px Display",0.3 MP Rear Camera,,,Unisoc
+Apple iPhone 12 Pro (512GB),139900,80.0,"6.1 inches, 1170 x 2532 px Display with Large Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,Memory Card Not Supported,6,512,Bionic
+Sony Xperia 1 II,69999,89.0,4000 mAh Battery with 21W Fast Charging,"6.5 inches, 1644 x 3840 px Display",12 MP Quad Rear & 8 MP Front Camera,8,256,Snapdragon
+Motorola Edge Plus,57999,89.0,5000 mAh Battery with 18W Fast Charging,"6.7 inches, 1080 x 2340 px, 90 Hz Display with Punch Hole",108 MP + 16 MP + 8 MP Triple Rear & 25 MP Front Camera,12,256,Snapdragon
+Samsung Galaxy Note 20,86000,87.0,4300 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,8,256,Exynos
+Samsung Galaxy A12,11999,71.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1560 px Display with Water Drop Notch",48 MP Quad Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi Note 12 Pro 4G,14999,77.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme GT Neo 3T (8GB RAM + 128GB),26499,81.0,5000 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme C30s (4GB RAM + 64GB),8990,62.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,4,64,Unisoc
+Apple iPhone 14 (512GB),95999,82.0,3279 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,512,Bionic
+iQOO 9T 5G,47990,85.0,4700 mAh Battery with 120W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 12 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Tecno Camon 19 Pro,17990,81.0,5000 mAh Battery with 33W Fast Charging,"6.8 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",64 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Helio
+OnePlus Nord 2 Lite 5G,22999,83.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Nokia 105 Plus,1299,78.25824800910125,"1.77 inches, 128 x 160 px Display",No Rear Camera,"Memory Card Supported, upto 32 GB",,,4
+Samsung Galaxy S22 Ultra 5G (8GB RAM + 128GB),99990,78.25824800910125,5000 mAh Battery with 45W Fast Charging,"6.8 inches, 1440 x 3080 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 40 MP Front Camera,8,128,Snapdragon
+POCO F4 GT 5G,39999,86.0,4700 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Xiaomi 11T Pro 5G (12GB RAM + 256GB),38999,88.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 5 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Vivo Y10,12490,63.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,4,128,Helio
+Nokia 2760 Flip,5490,78.25824800910125,5 MP Rear & 5 MP Front Camera,"Memory Card Supported, upto 32 GB",Kaios v3.0,,,1450
+Samsung Galaxy A83 5G,39990,86.0,4500 mAh Battery with 25W Fast Charging,"6.71 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 5 MP Triple Rear & 10 MP Front Camera,6,128,Snapdragon
+Motorola Moto A10,1339,78.25824800910125,"1.8 inches, 160 x 128 px Display",No Rear Camera,"Memory Card Supported, upto 32 GB",,,4
+Vivo Y33s,16685,80.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Huawei Mate 40 Pro 4G,69990,78.25824800910125,4400 mAh Battery with 66W Fast Charging,"6.76 inches, 1344 x 2772 px, 90 Hz Display with Punch Hole",50 MP + 20 MP + 12 MP Triple Rear & 13 MP Dual Front Camera,8,128,Kirin
+Micromax IN 2B,6999,66.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Unisoc
+Asus ROG Phone 6,71999,86.0,6000 mAh Battery with 65W Fast Charging,"6.78 inches, 1080 x 2448 px, 165 Hz Display",50 MP + 13 MP + 5 MP Triple Rear & 12 MP Front Camera,12,256,Snapdragon
+Realme X7 Max,26999,84.0,4500 mAh Battery with 50W Fast Charging,"6.43 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Realme 8 5G,16499,75.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Dimensity
+OPPO A55 5G,17990,74.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Dimensity
+Xiaomi Redmi 9,8999,68.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Helio
+Apple iPhone SE 2020,39900,63.0,1821 mAh Battery with 18W Fast Charging,"4.7 inches, 750 x 1334 px Display",12 MP Rear & 7 MP Front Camera,3,64,A13
+Zanco Tiny T1,2799,78.25824800910125,"0.49 inches, 64 x 32 px Display",No Rear Camera,No FM Radio,,,32
+Letv Y1 Pro Plus,5999,60.0,4000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1560 px Display with Small Notch",8 MP + Depth Sensor Dual Rear & 5 MP Front Camera,6,64,Tiger
+OnePlus Nord 5,34999,76.0,5000 mAh Battery with 120W Fast Charging,"6.57 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Vivo Y73T,16990,77.0,6000 mAh Battery with 44W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Dimensity
+OPPO Reno 9 Z,22990,84.0,4800 mAh Battery with 33W Fast Charging,"6.58 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo V25e,19990,84.0,4500 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 2 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Helio
+Infinix Hot 12 Pro,10850,74.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",50 MP + Depth Sensor Dual Rear & 8 MP Front Camera,6,64,Tiger
+Realme Narzo 50 5G (4GB RAM + 64GB),13499,75.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Dimensity
+itel it2163S,958,78.25824800910125,"1.8 inches, 160 x 128 px Display",No Rear Camera,"Memory Card Supported, upto 32 GB",,,4
+itel Vision 3,6699,61.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1612 x 720 px Display with Water Drop Notch",8 MP + 0.08 MP Dual Rear & 5 MP Front Camera,3,64,Unisoc
+OPPO A96 4G,17999,80.0,5000 mAh Battery with 33W Fast Charging,"6.59 inches, 1080 x 2412 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 11E 5G,13990,69.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Dimensity
+Honor Magic 4 Pro Plus 5G,94990,78.25824800910125,4600 mAh Battery with 120W Fast Charging,"6.76 inches, 1344 x 2772 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 13 MP Dual Front Camera,12,512,Snapdragon
+Tecno Spark 9T,8968,72.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Infinix Smart 6,7320,60.0,5000 mAh Battery,"6.6 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,2,64,Helio
+Realme C25Y (4GB RAM + 64GB),8999,69.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1600 x 720 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Tiger
+Samsung Galaxy A12 (6GB RAM + 128GB),13999,75.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1560 px Display with Water Drop Notch",48 MP Quad Rear & 8 MP Front Camera,6,128,Helio
+Tecno Camon 19,14746,79.0,5000 mAh Battery with 18W Fast Charging,"6.8 inches, 1080 x 2460 px Display with Punch Hole",64 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Xiaomi Redmi Note 10 Pro 5G,16999,83.0,5000 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Xiaomi Mi 11X 5G (8GB RAM + 128GB),25990,83.0,4520 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 5 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi Note 10 (6GB RAM + 128GB),16499,78.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi Note 10 Pro Max,19999,81.0,5020 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,64,Snapdragon
+Xiaomi Mi 10T 5G,23500,80.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 2400 x 1080 px, 144 Hz Display with Punch Hole",64 MP + 13 MP + 5 MP Triple Rear & 20 MP Front Camera,6,128,Snapdragon
+LG Velvet 5G,54999,85.0,4300 mAh Battery with 25W Fast Charging,"6.8 inches, 1080 x 2460 px Display with Water Drop Notch",48 MP + 8 MP + 5 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Motorola One Fusion Plus,19499,80.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2340 px Display",64 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+LG V60 ThinQ,79990,78.25824800910125,5000 mAh Battery with Fast Charging,"6.8 inches, 1080 x 2460 px Display with Punch Hole",Dual Display,8,128,Snapdragon
+Samsung Galaxy Note 10 Lite,39999,83.0,4500 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",12 MP + 12 MP + 12 MP Triple Rear & 32 MP Front Camera,6,128,Exynos
+Samsung Galaxy Note 10 Plus 5G,92999,89.0,4300 mAh Battery with Fast Charging,"6.8 inches, 1440 x 3040 px Display with Punch Hole",12 MP Quad Rear & 10 MP Front Camera,12,256,Exynos
+Xiaomi Qin 1,1799,78.25824800910125,1480 mAh Battery,"2.8 inches, 240 x 320 px Display",No Rear Camera,,,Helio
+iQOO Neo 7 Racing Edition,32990,84.0,5000 mAh Battery with 120W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Samsung Galaxy A04s (4GB RAM + 128GB),14499,72.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,128,Exynos
+Vivo Y35 5G,13999,70.0,5000 mAh Battery with 15W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Dimensity
+Vivo Y02 (2GB RAM + 32GB),7999,78.25824800910125,5000 mAh Battery with 10W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,Helio
+itel Vision 3 (2GB RAM + 32GB),5785,78.25824800910125,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1612 x 720 px Display with Water Drop Notch",8 MP + 0.08 MP Dual Rear & 5 MP Front Camera,2,32,Unisoc
+Xiaomi Redmi Note 11R,12990,73.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Dimensity
+Poco M6 Pro,19990,84.0,5100 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+OPPO A97 5G,23990,79.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 8 MP Front Camera,12,256,Dimensity
+Samsung Galaxy A24,17999,77.0,4000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2408 px Display with Water Drop Notch",48 MP + 8 MP + 5 MP Triple Rear & 16 MP Front Camera,6,64,Exynos
+Infinix Note 13 Pro,16999,80.0,5000 mAh Battery with 120W Fast Charging,"6.91 inches, 1080 x 2460 px Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,128,Helio
+Honor Play 30,9999,68.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,4,128,Snapdragon
+Infinix Smart 6 Plus,8299,63.0,5000 mAh Battery,"6.82 inches, 720 x 1600 px Display with Water Drop Notch",8 MP + Depth Sensor Dual Rear & 5 MP Front Camera,3,64,Helio
+Sony Xperia 5 IV 5G,82199,89.0,5000 mAh Battery with 30W Fast Charging,"6.1 inches, 1080 x 2520 px, 120 Hz Display",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,8,256,Snapdragon
+Samsung Guru GT-E1215,1850,78.25824800910125,No Rear Camera,No FM Radio,,,,800
+Nubia Z40 Pro 5G,49990,84.0,5000 mAh Battery with 80W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",64 MP + 50 MP + 8 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Nokia G21,11999,71.0,5050 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Unisoc
+Xiaomi 12 Lite 5G,29990,82.0,4300 mAh Battery with 67W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Snapdragon
+Oppo Find N 5G,92249,78.25824800910125,4500 mAh Battery with 33W Fast Charging,"7.1 inches, 1792 x 1920 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",8,256,Snapdragon
+Apple iPhone 13 Pro Max (256GB),139900,84.0,4352 mAh Battery with Fast Charging,"6.7 inches, 1284 x 2778 px, 120 Hz Display with Small Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,256,Bionic
+Vivo Y21s,14990,74.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Helio
+OPPO F19s,15988,79.0,5000 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy M21 2021,11725,76.0,6000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2340 px Display with Water Drop Notch",48 MP + 8 MP + 5 MP Triple Rear & 20 MP Front Camera,4,64,Exynos
+OPPO F19 Pro,17994,80.0,4310 mAh Battery with 30W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,8,128,Helio
+OPPO X 2021,134999,86.0,4000 mAh Battery with 45W Fast Charging,"7.4 inches, 1440 x 3200 px Display",Dual Display,8,256,Snapdragon
+OnePlus Nord N10,25595,81.0,4300 mAh Battery with 30W Fast Charging,"6.49 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Gionee M12 Pro,7499,67.0,4000 mAh Battery,"6.2 inches, 720 x 1520 px Display with Water Drop Notch",16 MP Rear & 13 MP Front Camera,6,128,Helio
+Poco M2,10890,74.0,5000 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",13 MP Quad Rear & 8 MP Front Camera,6,64,Helio
+OPPO F17 Pro,18990,83.0,4015 mAh Battery with 30W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Dual Punch Hole",48 MP Quad Rear & 16 MP + 2 MP Dual Front Camera,8,128,Helio
+Motorola Moto G 5G,19990,82.0,5000 mAh Battery with 20W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A50s,15990,80.0,4000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2340 px Display with Water Drop Notch",48 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,4,128,Exynos
+Samsung Galaxy Note 10 Plus,58999,89.0,4300 mAh Battery with 45W Fast Charging,"6.8 inches, 1440 x 3040 px Display with Punch Hole",12 MP Quad Rear & 10 MP Front Camera,12,256,Exynos
+Vivo Y15,12500,71.0,5000 mAh Battery,"6.35 inches, 720 x 1544 px Display with Water Drop Notch",13 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Helio
+Vivo S1 Pro,29999,82.0,4500 mAh Battery with 18W Fast Charging,"6.38 inches, 1080 x 2340 px Display with Water Drop Notch",48 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo T3 Pro,31990,86.0,4700 mAh Battery with 80W Fast Charging,"6.67 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Vivo V21s,29999,86.0,4000 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 44 MP Front Camera,8,128,Dimensity
+Asus ROG Phone 6D Ultimate,107990,78.25824800910125,6000 mAh Battery with 65W Fast Charging,"6.78 inches, 1080 x 2448 px, 165 Hz Display",Dual Display,16,512,Dimensity
+Motorola Moto Edge 30 Neo,31990,84.0,4020 mAh Battery with 68W Fast Charging,"6.28 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 13 MP Dual Rear & 32 MP Front Camera,8,128,Snapdragon
+Xiaomi 12T,48990,87.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1220 x 2712 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Dimensity
+Huawei Mate 50 Pro 5G,99990,85.0,4500 mAh Battery with 66W Fast Charging,"6.76 inches, 1440 x 3200 px, 120 Hz Display with Small Notch",64 MP + 50 MP + 13 MP Triple Rear & 13 MP Front Camera,8,256,Kirin
+Realme C32,9499,65.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Tiger
+Huawei Mate Xs 2,162990,89.0,4600 mAh Battery with 66W Fast Charging,"7.8 inches, 2200 x 2480 px, 120 Hz Display with Punch Hole",Foldable Display,8,512,Snapdragon
+iQOO Z7 Pro 5G,24999,80.0,5000 mAh Battery with 67W Fast Charging,"6.62 inches, 1080 x 2412 px, 144 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Apple iPhone 15,82990,72.0,3285 mAh Battery with Fast Charging,"6.06 inches, 1170 x 2532 px Display with Punch Hole",50 MP + 13 MP Dual Rear & 13 MP Front Camera,6,128,Bionic
+Infinix Note 11S (8GB RAM + 128GB),15999,79.0,5000 mAh Battery with 33W Fast Charging,"6.95 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Tecno Spark 8 (4GB RAM + 64GB),8999,64.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",16 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Oppo A56 5G,17990,73.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Dimensity
+Vivo X80 Pro Plus 5G,82990,78.25824800910125,4500 mAh Battery with 120W Fast Charging,"6.78 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 32 MP Front Camera,12,256,Snapdragon
+Xiaomi Redmi 10 Prime (6GB RAM + 128GB),12999,77.0,6000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 8 MP Front Camera,6,128,Helio
+Huawei Nova 9,29990,83.0,4300 mAh Battery with 66W Fast Charging,"6.57 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Tecno Pop 5 Go,6999,78.25824800910125,4000 mAh Battery,"6.1 inches, 720 x 1520 px Display with Water Drop Notch",5 MP + 0.3 MP Dual Rear & 5 MP Front Camera,1,16,Spreadtrum
+Huawei P50 Pro 4G,60999,78.25824800910125,4360 mAh Battery with 66W Fast Charging,"6.6 inches, 1288 x 2700 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 13 MP Front Camera,8,256,Snapdragon
+Xiaomi Redmi K50 5G,27990,83.0,5500 mAh Battery with 67W Fast Charging,"6.67 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Dimensity
+Nokia C01 Plus,5249,78.25824800910125,3000 mAh Battery,"5.45 inches, 720 x 1440 px Display",5 MP Rear & 5 MP Front Camera,2,16,Unisoc
+Realme Q3,14999,80.0,5000 mAh Battery with 30W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+OPPO Reno 6 Pro Plus 5G,44990,87.0,4500 mAh Battery with 65W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Motorola Edge S,22490,87.0,5000 mAh Battery with 20W Fast Charging,"6.7 inches, 1080 x 2520 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP + 8 MP Dual Front Camera,6,128,Snapdragon
+Oppo Find X3 Pro,50990,78.25824800910125,4500 mAh Battery with 65W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 32 MP Front Camera,12,256,Snapdragon
+Poco M3,11499,75.0,6000 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",48 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,64,Snapdragon
+itel S16,5990,78.25824800910125,4000 mAh Battery,"6.5 inches, 1600 x 720 px Display with Water Drop Notch",8 MP + 2 MP + 0.3 MP Triple Rear & 8 MP Front Camera,1,16,Unisoc
+Vivo V20 Pro,27000,84.0,4000 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Small Notch",64 MP + 8 MP + 2 MP Triple Rear & 44 MP + 8 MP Dual Front Camera,8,128,Snapdragon
+Xiaomi Mi 10T Pro 5G,29999,86.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",108 MP + 13 MP + 5 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Vivo V19 (8GB RAM + 256GB),27990,84.0,4500 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Dual Punch Hole",48 MP Quad Rear & 32 MP + 8 MP Dual Front Camera,8,256,Snapdragon
+Nokia 400 4G,3290,78.25824800910125,0.3 MP Rear & 0.3 MP Front Camera,"Memory Card Supported, upto 64 GB",Bluetooth,,,2000
+Samsung Galaxy S20 5G,74999,89.0,4000 mAh Battery with 25W Fast Charging,"6.2 inches, 1440 x 3200 px Display with Punch Hole",64 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,8,128,Exynos
+Vivo U3,9990,72.0,5000 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",16 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+Oppo K5 (8GB RAM + 128GB),19990,82.0,4000 mAh Battery with 30W Fast Charging,"6.4 inches, 1080 x 2340 px Display with Water Drop Notch",64 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Realme XT,13279,75.0,4000 mAh Battery with 20W Fast Charging,"6.4 inches, 1080 x 2340 px Display with Water Drop Notch",64 MP Quad Rear & 16 MP Front Camera,4,64,Snapdragon
+Vivo Y12 (3GB RAM + 64GB),11000,68.0,5000 mAh Battery,"6.35 inches, 720 x 1544 px Display with Water Drop Notch",13 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,3,64,Helio
+Apple iPod Touch (7th Gen),18900,78.25824800910125,8 MP Rear & 1.2 MP Front Camera,iOS v12,No FM Radio,,,32
+Xiaomi Poco F1 (6GB RAM + 128GB),12999,78.0,4000 mAh Battery with Fast Charging,"6.18 inches, 1080 x 2246 px Display with Large Notch",12 MP + 5 MP Dual Rear & 20 MP Front Camera,6,128,Snapdragon
+Poco C50 (3GB RAM + 32GB),7299,61.0,5000 mAh Battery with 10W Fast Charging,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Karbonn KU3i,995,78.25824800910125,"1.8 inches, 128 x 160 px Display",No Rear Camera,"Memory Card Supported, upto 16 GB",,,52
+iKall Z19,7999,61.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",20 MP Rear & 13 MP Front Camera,4,32,Quad
+Xiaomi Redmi K60 Gaming Edition,54990,86.0,5000 mAh Battery with 67W Fast Charging,"6.73 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Vivo S17 Pro,49990,77.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Honor 80 Pro Plus,54990,78.25824800910125,4500 mAh Battery with 100W Fast Charging,"6.78 inches, 1200 x 2652 px, 120 Hz Display with Punch Hole",200 MP + 50 MP + 8 MP Triple Rear & 50 MP Front Camera,12,256,Snapdragon
+Apple iPhone SE 4,49990,60.0,"6.1 inches, 750 x 1580 px Display",12 MP Rear & 10.8 MP Front Camera,Memory Card Not Supported,,64,Bionic
+Tecno Pova Neo 5G,15499,71.0,6000 mAh Battery with 18W Fast Charging,"6.8 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP Dual Rear & 8 MP Front Camera,4,128,Dimensity
+Apple iPhone 14 Pro Max (512GB),169900,78.0,4323 mAh Battery with Fast Charging,"6.7 inches, 1290 x 2796 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,512,Bionic
+Google Pixel 8,53990,75.0,4830 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP Dual Rear & 10.1 MP Front Camera,8,128,Google
+Vivo T2x 5G,18990,80.0,6000 mAh Battery with 44W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 16 MP Front Camera,8,128,Dimensity
+Motorola Moto G52 5G,16999,76.0,5000 mAh Battery with 33W Fast Charging,"6.6 inches, 2460 x 1080 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+Motorola Edge 40 5G,34999,86.0,4200 mAh Battery with 67W Fast Charging,"6.5 inches, 1080 x 2412 px, 144 Hz Display",50 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo X Note 5G (12GB RAM + 512GB),82990,78.25824800910125,5000 mAh Battery with 80W Fast Charging,"7 inches, 1440 x 3080 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 16 MP Front Camera,12,512,Snapdragon
+Realme GT 2 Pro 5G (12GB RAM + 256GB),46999,89.0,5000 mAh Battery with 65W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 2 MP Triple Rear & 32 MP Front Camera,12,256,Snapdragon
+Vivo Y15C,8499,66.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,32,Helio
+Honor X8,16999,76.0,4000 mAh Battery with 22.5W Fast Charging,"6.7 inches, 1080 x 2388 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A03 (4GB RAM + 64GB),11499,69.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1560 px Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Unisoc
+Samsung Galaxy S22 Plus 5G (8GB RAM + 256GB),88999,88.0,4500 mAh Battery with 45W Fast Charging,"6.6 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 10 MP Triple Rear & 10 MP Front Camera,8,256,Snapdragon
+Vivo Y33T,15990,81.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi 11i 5G (8GB RAM + 128GB),24990,83.0,5160 mAh Battery with 67W Fast Charging,"6.67 inches, 2400 x 1080 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Oppo Find X5 Pro 5G,79990,78.25824800910125,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1440 x 3216 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 13 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Tecno Spark Go 2022,6249,61.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,2,32,Octa
+Vivo Y21e,12499,69.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,64,Snapdragon
+Xiaomi Redmi 9A Sport,6499,61.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,2,32,Helio
+Apple iPhone 13 Pro Max (1TB),179900,86.0,4352 mAh Battery with Fast Charging,"6.7 inches, 1284 x 2778 px, 120 Hz Display with Small Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,,Bionic
+Vivo Y12G (3GB RAM + 64GB),11990,68.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,3,64,Snapdragon
+Vivo V23e,26990,82.0,4050 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 50 MP Front Camera,8,128,Helio
+Samsung Galaxy F22 (6GB RAM + 128GB),13499,76.0,6000 mAh Battery,"6.4 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",48 MP Quad Rear & 13 MP Front Camera,6,128,Helio
+Xiaomi 12 Ultra 5G,75999,78.25824800910125,4800 mAh Battery with 67W Fast Charging,"6.73 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 20 MP Front Camera,12,256,Snapdragon
+Micromax IN 2C,5999,60.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,3,32,Tiger
+Samsung Galaxy A03s,8499,67.0,5000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Helio
+OPPO A54 (4GB RAM + 128GB),11990,71.0,5000 mAh Battery with Fast Charging,"6.51 inches, 1600 x 720 px Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Helio
+Xiaomi Redmi 20X,10990,77.0,5000 mAh Battery with 18W Fast Charging,"6.43 inches, 1080 x 2340 px, 90 Hz Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,4,128,Dimensity
+Xiaomi Mi Mix Fold,109990,78.25824800910125,5020 mAh Battery with 67W Fast Charging,"8.01 inches, 1860 x 2480 px, 90 Hz Display","Foldable Display, Dual Display",12,256,Snapdragon
+Realme Narzo 30 5G,16999,80.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+OPPO A54,12199,70.0,5000 mAh Battery with Fast Charging,"6.51 inches, 1600 x 720 px Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Helio
+Oppo A15s (4GB RAM + 128GB),11490,72.0,4230 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Helio
+itel A56,5490,78.25824800910125,4000 mAh Battery,"6 inches, 720 x 1600 px Display",8 MP Dual Rear & 5 MP Front Camera,1,16,Quad
+Xiaomi Redmi 9 Power,11499,74.0,6000 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",48 MP Quad Rear & 8 MP Front Camera,4,64,Snapdragon
+Samsung Galaxy S21 Plus,59450,88.0,4800 mAh Battery with 25W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,8,128,Exynos
+POCO M2 Pro,12799,76.0,5000 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,4,64,Snapdragon
+Samsung Galaxy S20 Plus,83000,88.0,4500 mAh Battery with 25W Fast Charging,"6.7 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 10 MP Front Camera,8,128,Exynos
+Realme 6 Pro,14490,80.0,4300 mAh Battery with 30W Fast Charging,"6.6 inches, 1080 x 2400 px, 90 Hz Display with Dual Punch Hole",64 MP Quad Rear & 16 MP + 8 MP Dual Front Camera,6,64,Snapdragon
+Huawei P40 Pro,82990,78.25824800910125,4200 mAh Battery with 40W Fast Charging,"6.58 inches, 1200 x 2640 px, 90 Hz Display with Dual Punch Hole",50 MP Quad Rear & 32 MP Dual Front Camera,8,256,Kirin
+Vivo Y11 (2019),9490,64.0,5000 mAh Battery,"6.35 inches, 720 x 1544 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,32,Snapdragon
+Vivo V15 Pro (8GB RAM +128GB),25000,78.0,3700 mAh Battery with Fast Charging,"6.39 inches, 1080 x 2316 px Display",48 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Vivo Y95,15000,65.0,4030 mAh Battery,"6.22 inches, 1520 x 720 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 20 MP Front Camera,4,64,Snapdragon
+Vivo V11i,20990,70.0,3315 mAh Battery,"6.3 inches, 1080 x 2280 px Display",16 MP + 5 MP Dual Rear & 25 MP Front Camera,4,128,Helio
+Samsung Galaxy S9 Plus (128GB),34999,78.0,3500 mAh Battery with Fast Charging,"6.2 inches, 1440 x 2960 px Display",12 MP + 12 MP Dual Rear & 8 MP Front Camera,6,128,Exynos
+Realme GT Neo 4T,29999,80.0,5000 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Vivo Y53t,11999,67.0,6000 mAh Battery with 15W Fast Charging,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Dimensity
+Samsung Galaxy A04 (4GB RAM + 128GB),12999,72.0,5000 mAh Battery with Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Helio
+Leitz Phone 2,124990,89.0,5000 mAh Battery with Fast Charging,"6.6 inches, 1260 x 2730 px, 240 Hz Display with Punch Hole",47.2 MP + 1.9 MP Dual Rear & 12.6 MP Front Camera,12,256,Snapdragon
+Xiaomi Redmi K60i,28999,85.0,5080 mAh Battery with 120W Fast Charging,"6.67 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Infinix Hot 20S,12999,77.0,5000 mAh Battery with 18W Fast Charging,"6.78 inches, 1080 x 2460 px Display with Water Drop Notch",50 MP + Depth Sensor Dual Rear & 8 MP Front Camera,8,128,Helio
+Realme GT Neo 3T (8GB RAM + 256GB),28499,82.0,5000 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Snapdragon
+Apple iPhone 14 Plus (512GB),104999,83.0,4325 mAh Battery with Fast Charging,"6.7 inches, 1284 x 2778 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,6,512,Bionic
+Apple iPhone 14 Pro (1TB),172999,77.0,3200 mAh Battery with Fast Charging,"6.1 inches, 1179 x 2556 px, 120 Hz Display",48 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,,Bionic
+Xiaomi Redmi 13 Prime 5G,17990,79.0,5100 mAh Battery with 18W Fast Charging,"6.73 inches, 1080 x 2408 px, 120 Hz Display with Punch Hole",64 MP + 2 MP Dual Rear & 16 MP Front Camera,6,128,Snapdragon
+Xiaomi Redmi 11 Prime (6GB RAM + 128GB),13774,76.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Helio
+itel Magic X,2239,78.25824800910125,"48 MB RAM, 128 MB inbuilt",1200 mAh Battery,"2.4 inches, 240 x 320 px Display",,,No
+Nokia C21 Plus (4GB RAM + 64GB),8999,64.0,5050 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Unisoc
+OnePlus Nord N300,18990,75.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 16 MP Front Camera,4,64,Dimensity
+Tecno Camon 19 Neo,14999,77.0,5000 mAh Battery with 18W Fast Charging,"6.8 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",48 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Helio
+Realme Narzo 50i Prime,7999,61.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,3,32,Tiger
+Xiaomi Redmi K50 Ultra 5G,39999,85.0,5000 mAh Battery with 120W Fast Charging,"6.67 inches, 1220 x 2712 px, 144 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+OPPO A57 4G,11990,67.0,5000 mAh Battery with 33W Fast Charging,"6.56 inches, 720 x 1612 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,64,Helio
+Infinix Note 12 (6GB RAM + 128GB),12999,77.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 2400 x 1080 px Display with Punch Hole",50 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Samsung Galaxy S23 FE 5G,54999,77.0,4500 mAh Battery with Fast Charging,"6.5 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Octa
+Samsung Galaxy M51s 5G,24990,72.0,6000 mAh Battery with Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",64 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,6,128,Octa
+Vivo X80 5G (12GB RAM + 256GB),59999,88.0,4500 mAh Battery with 80W Fast Charging,"6.78 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 12 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Poco X6 Pro 5G,19999,72.0,5000 mAh Battery with Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,128,Snapdragon
+Infinix Note 12 (G96),16999,79.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",50 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+Samsung Galaxy M14,14999,60.0,6000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",48 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Exynos
+Vivo T2 Pro 5G,29990,76.0,4500 mAh Battery with 67W Fast Charging,"6.44 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Xiaomi Redmi 10 Prime Plus 5G,13990,69.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Dual Rear & 5 MP Front Camera,4,128,Dimensity
+Xiaomi Redmi Note 11 Pro 4G,17999,81.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,6,128,Helio
+Realme Narzo 50A Prime,11399,73.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 3 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Tiger
+Eunity U1 King,599,78.25824800910125,1000 mAh Battery,"1.8 inches, 260 x 240 px Display",0.3 MP Rear Camera,,,1.77
+Vivo Y55s 5G,19990,79.0,6000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,8,128,Dimensity
+Vivo Y21T,15499,74.0,5000 mAh Battery with 18W Fast Charging,"6.51 inches, 1600 x 720 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Snapdragon
+Gionee K10,6999,78.25824800910125,4800 mAh Battery,"6.8 inches, 720 x 1600 px Display with Punch Hole",13 MP Rear & 5 MP Front Camera,3,32,Tiger
+Xiaomi Redmi Note 10 Lite (4GB RAM + 128GB),12499,77.0,5020 mAh Battery with 18W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,4,128,Snapdragon
+Apple iPhone 13 (512GB),91999,80.0,3240 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,4,512,Bionic
+Infinix Hot 11S,9690,71.0,5000 mAh Battery,"6.78 inches, 1080 x 2480 px, 90 Hz Display with Punch Hole",50 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Realme GT Explorer Master Edition,32990,85.0,4500 mAh Battery with 65W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Xiaomi Mi 12 5G,42990,87.0,4500 mAh Battery with 67W Fast Charging,"6.28 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 13 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+CAT S22 Flip,14999,78.25824800910125,2000 mAh Battery,"4 inches, 480 x 640 px Display",Dual Display,2,16,Qualcomm
+Xiaomi Mi 11 Lite (8GB RAM + 128GB),18699,82.0,4250 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 5 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+DIZO Star 500,1749,78.25824800910125,1900 mAh Battery,"2.8 inches, 240 x 320 px Display",0.3 MP Rear Camera,,,SC6531E
+Realme Q3i 5G,10990,76.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Dimensity
+Xiaomi Mi 11X Pro,30990,85.0,4520 mAh Battery with 33W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 5 MP Triple Rear & 20 MP Front Camera,8,128,Snapdragon
+Lenovo Legion Pro 2,59999,89.0,5000 mAh Battery with 120W Fast Charging,"6.5 inches, 1080 x 2400 px, 144 Hz Display",64 MP + 16 MP Dual Rear & 20 MP Front Camera,16,512,Snapdragon
+Samsung Galaxy M62,23999,83.0,7000 mAh Battery with Fast Charging,"6.71 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,6,128,Exynos
+Realme Q2i,9999,69.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Dimensity
+Nokia 215 4G,3099,78.25824800910125,1150 mAh Battery,"2.4 inches, 240 x 320 px Display",No Rear Camera,,,Unisoc
+Apple iPhone 12 Pro (256GB),119900,80.0,"6.1 inches, 1170 x 2532 px Display with Large Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,Memory Card Not Supported,6,256,Bionic
+Xiaomi Redmi 9i (4GB RAM + 128GB),9299,67.0,5000 mAh Battery with 10W Fast Charging,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,4,128,Helio
+Realme 6 (6GB RAM + 64GB),12989,77.0,4300 mAh Battery with 30W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,6,64,Helio
+Samsung Galaxy A01 Core,4999,78.25824800910125,3000 mAh Battery,"5.3 inches, 720 x 1480 px Display",8 MP Rear & 5 MP Front Camera,1,16,(28
+LG Folder 2,11999,78.25824800910125,"2.8 inches, 240 x 320 px Display",2 MP Rear Camera,Memory Card Supported,,,1
+Oppo Reno 5,29990,83.0,4300 mAh Battery with 65W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Snapdragon
+Oppo A31 2020 (6GB RAM + 128GB),12490,72.0,4230 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",12 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Helio
+Sony Xperia 10 II,27999,75.0,3600 mAh Battery with 18W Fast Charging,"6 inches, 1080 x 2520 px, 90 Hz Display",12 MP + 8 MP + 8 MP Triple Rear & 8 MP Front Camera,4,128,Snapdragon
+Vivo Y91c,8199,78.25824800910125,4030 mAh Battery,"6.22 inches, 720 x 1520 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,2,32,Helio
+Huawei Nova 7i,21990,81.0,4200 mAh Battery with 40W Fast Charging,"6.4 inches, 1080 x 2340 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,8,128,Kirin
+Vivo Y19,20000,73.0,5000 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",16 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Helio
+Vivo U3 (6GB RAM + 64GB),11990,74.0,5000 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",16 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,64,Snapdragon
+Xiaomi Redmi Note 9,11989,75.0,5020 mAh Battery with 22.5W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,4,64,Helio
+Xiaomi Redmi 8 (4GB RAM + 64GB),11490,66.0,5000 mAh Battery with 18W Fast Charging,"6.22 inches, 720 x 1520 px Display with Water Drop Notch",12 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Snapdragon
+Motorola One Macro,11490,68.0,4000 mAh Battery with 10W Fast Charging,"6.2 inches, 720 x 1520 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Google Pixel 3a XL,15999,67.0,3700 mAh Battery with 18W Fast Charging,"6 inches, 1080 x 2160 px Display",12.2 MP Rear & 8 MP Front Camera,4,64,Qualcomm
+Samsung Galaxy A40,17990,69.0,3100 mAh Battery with 15W Fast Charging,"5.9 inches, 1080 x 2340 px Display with Water Drop Notch",16 MP + 5 MP Dual Rear & 25 MP Front Camera,4,64,Samsung
+Samsung Galaxy S10 5G,78990,86.0,4500 mAh Battery with 25W Fast Charging,"6.7 inches, 1440 x 3040 px Display",16 MP + 12 MP + 12 MP Triple Rear & 10 MP Front Camera,8,256,Exynos
+Huawei Honor 9N,10949,66.0,3000 mAh Battery,"5.84 inches, 1080 x 2280 px Display with Small Notch",13 MP + 2 MP Dual Rear & 16 MP Front Camera,4,64,Kirin
+Xiaomi Redmi Note 4,10300,65.0,4100 mAh Battery,"5.5 inches, 1080 x 1920 px Display",13 MP Rear & 5 MP Front Camera,4,64,Qualcomm
+BlackZone Ultra 4G,1899,78.25824800910125,2500 mAh Battery,"1.8 inches, 480 x 640 px Display",2 MP Rear Camera,,,Single
+Doogee V Max,45999,88.0,22000 mAh Battery with 33W Fast Charging,"6.58 inches, 1080 x 2408 px, 120 Hz Display with Water Drop Notch",108 MP + 20 MP + 16 MP Triple Rear & 32 MP Front Camera,12,256,Dimensity
+Huawei Nova Y61,21990,63.0,5000 mAh Battery with 22.5W Fast Charging,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Octa
+iQOO Z9,19990,76.0,5000 mAh Battery with 45W Fast Charging,"6.67 inches, 1080 x 2412 px, 120 Hz Display with Water Drop Notch",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Vivo V29,32990,84.0,5000 mAh Battery with 80W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+Poco M5 (6GB RAM + 128GB),14499,77.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2400 px, 90 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,6,128,Helio
+Nokia X30,41990,85.0,4200 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 13 MP Dual Rear & 16 MP Front Camera,6,128,Snapdragon
+Tecno Pova Neo 2,13990,67.0,7000 mAh Battery,"6.82 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",16 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Helio
+Nokia 110 (2022),1599,78.25824800910125,1000 mAh Battery,"1.77 inches, 120 x 160 px Display","Memory Card Supported, upto 32 GB",,,No
+Nokia 5710 XpressAudio,4799,78.25824800910125,"48 MB RAM, 128 MB inbuilt",1450 mAh Battery,"2.4 inches, 240 x 320 px Display",,,No
+Vivo Y15C (3GB RAM + 64GB),10490,67.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,64,Helio
+Huawei Nova 10,29990,82.0,4000 mAh Battery with 66W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+Huawei Nova Y90,22990,82.0,5000 mAh Battery with 40W Fast Charging,"6.7 inches, 1080 x 2388 px, 90 Hz Display with Punch Hole",50 MP Quad Rear & 8 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy A92 5G,47990,80.0,5000 mAh Battery with Fast Charging,"6.7 inches, 1080 x 2400 px Display with Punch Hole",48 MP + 12 MP + 5 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Infinix Note 12 VIP,19999,84.0,4500 mAh Battery with 120W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP + 13 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+OnePlus Nord 4 5G,29999,83.0,4500 mAh Battery with 80W Fast Charging,"6.43 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 12 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+Realme Narzo 50A Prime (4GB RAM + 128GB),11879,74.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Tiger
+OnePlus Ace 5G,28990,84.0,4500 mAh Battery with 150W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+iQOO 9 5G (12GB RAM + 256GB),39990,85.0,4350 mAh Battery with 120W Fast Charging,"6.56 inches, 1080 x 2376 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 13 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Xiaomi Redmi Note 12T 5G,15999,78.0,5000 mAh Battery with 33W Fast Charging,"6.52 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,64,Dimensity
+Oppo A96 5G,22990,82.0,4500 mAh Battery with 33W Fast Charging,"6.43 inches, 1080 x 2400 px Display with Punch Hole",48 MP + 2 MP Dual Rear & 16 MP Front Camera,8,256,Snapdragon
+Royole FlexPai 3 5G,149999,87.0,3360 mAh Battery,"7.2 inches, 1440 x 1920 px Display","Foldable Display, Dual Display",8,128,Snapdragon
+Tecno Camon 18,11499,75.0,5000 mAh Battery with 18W Fast Charging,"6.8 inches, 1080 x 2460 px, 90 Hz Display with Punch Hole",48 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Helio
+Tecno Phantom X Pro,22999,84.0,5000 mAh Battery with 44W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP Quad Rear & 48 MP + 8 MP Dual Front Camera,8,256,Helio
+Tecno Spark 8T,7999,70.0,5000 mAh Battery,"6.6 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Realme GT Neo2 5G,31999,82.0,5000 mAh Battery with 65W Fast Charging,"6.62 inches, 2400 x 1080 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Sony Xperia 10 III Lite 5G,30990,78.0,4500 mAh Battery with 30W Fast Charging,"6 inches, 1080 x 2520 px Display",12 MP + 8 MP + 8 MP Triple Rear & 8 MP Front Camera,6,64,Snapdragon
+Realme G1,7999,64.0,6000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Helio
+Tecno Pova 2,10999,74.0,7000 mAh Battery with 18W Fast Charging,"6.95 inches, 1080 x 2460 px Display with Punch Hole",48 MP Quad Rear & 8 MP Front Camera,4,64,Helio
+Poco X4,14990,79.0,5000 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Motorola Moto G40 Fusion,14499,77.0,6000 mAh Battery with 20W Fast Charging,"6.78 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Snapdragon
+OnePlus 9T,44999,86.0,4500 mAh Battery with 65W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme 8 (8GB RAM + 128GB),17999,83.0,5000 mAh Battery with 30W Fast Charging,"6.4 inches, 1080 x 2400 px Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,8,128,Helio
+Realme Narzo 30 Pro 5G (8GB RAM +128GB),19999,83.0,5000 mAh Battery with 30W Fast Charging,"6.5 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Itel A23 Pro,3999,78.25824800910125,2400 mAh Battery,"5 inches, 854 x 480 px Display",5 MP Rear & 2 MP Front Camera,1,8,Spreadtrum
+Samsung Galaxy S21 Ultra 5G (12GB RAM + 128GB),101999,78.25824800910125,5000 mAh Battery with 25W Fast Charging,"6.8 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 40 MP Front Camera,12,128,Exynos
+Oppo Reno 5 Pro 5G,38700,84.0,4350 mAh Battery with 65W Fast Charging,"6.53 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 32 MP Front Camera,8,128,Dimensity
+OnePlus Nord SE,19999,73.0,4500 mAh Battery with 65W Fast Charging,"6.3 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,4,64,Snapdragon
+Samsung Galaxy M12,10999,72.0,6000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",48 MP Quad Rear & 8 MP Front Camera,4,64,Exynos
+OnePlus Nord N100,16990,68.0,5000 mAh Battery with 18W Fast Charging,"6.52 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Snapdragon
+Apple iPhone 12 Mini (256GB),55999,75.0,"5.4 inches, 1080 x 2340 px Display",12 MP + 12 MP Dual Rear & 12 MP Front Camera,Memory Card Not Supported,4,256,Bionic
+Apple iPhone 12 (256GB),67999,76.0,"6.1 inches, 1170 x 2532 px Display with Large Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,Memory Card Not Supported,4,256,Bionic
+OPPO A15,9999,66.0,4230 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,3,32,Helio
+Xiaomi Redmi Note 9 Pro (4GB RAM + 128GB),14439,77.0,5020 mAh Battery with 18W Fast Charging,"6.67 inches, 1080 x 2400 px Display with Punch Hole",48 MP Quad Rear & 16 MP Front Camera,4,128,Snapdragon
+Nokia 150 (2020),2499,78.25824800910125,1020 mAh Battery,"2.4 inches, 240 x 320 px Display",0.3 MP Rear Camera,,,No
+Oppo A12,9990,64.0,4230 mAh Battery,"6.22 inches, 1520 x 720 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Realme X50 Pro 5G (8GB RAM + 128GB),24999,85.0,4200 mAh Battery with 65W Fast Charging,"6.44 inches, 1080 x 2400 px, 90 Hz Display with Dual Punch Hole",64 MP Quad Rear & 32 MP + 8 MP Dual Front Camera,8,128,Snapdragon
+Samsung Galaxy S20 Plus 5G,85990,78.25824800910125,4500 mAh Battery with 25W Fast Charging,"6.7 inches, 1440 x 3200 px Display with Punch Hole",64 MP Quad Rear & 10 MP Front Camera,8,128,Exynos
+Xiaomi Redmi K20 Pro Signature Edition,480000,88.0,4000 mAh Battery with 27W Fast Charging,"6.39 inches, 1080 x 2340 px Display",48 MP + 13 MP + 8 MP Triple Rear & 20 MP Front Camera,8,256,Snapdragon
+Xiaomi Redmi Note 8 Pro,16999,78.0,4500 mAh Battery with 18W Fast Charging,"6.53 inches, 1080 x 2340 px Display with Water Drop Notch",64 MP Quad Rear & 20 MP Front Camera,6,64,Helio
+Realme A1,8999,78.25824800910125,4000 mAh Battery,"6.2 inches, 720 x 1520 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,2,16,Helio
+OPPO A73,15990,62.0,3200 mAh Battery,"6 inches, 1080 x 2160 px Display",13 MP Rear & 16 MP Front Camera,3,32,Helio
+Nokia 3310 4G,3999,78.25824800910125,"2.4 inches, 240 x 320 px Display",2 MP Rear Camera,"Memory Card Supported, upto 32 GB",,,256
+Lyf Earth 2,3890,78.25824800910125,2500 mAh Battery,"5 inches, 1080 x 1920 px Display",13 MP Rear & 13 MP Front Camera,3,32,Snapdragon
+Samsung Guru E1200,1685,78.25824800910125,"1.5 inches, 128 x 128 px Display",No Rear Camera,No FM Radio,,,No
+Apple iPhone 15 Plus,84990,75.0,4532 mAh Battery with Fast Charging,"6.71 inches, 1284 x 2778 px, 120 Hz Display with Small Notch",12 MP + 12 MP Dual Rear & 12 MP Front Camera,8,128,Bionic
+Vivo Y55s 2023,21999,78.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2408 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 8 MP Front Camera,4,128,Dimensity
+iKall K88 Pro 4G,2099,78.25824800910125,"2.4 inches, 240 x 360 px Display",0.3 MP Rear Camera,"Memory Card Supported, upto 128 GB",,,48
+Lava Blaze NXT,8999,66.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+Eunity U1 Livo,649,78.25824800910125,1000 mAh Battery,"1.8 inches, 280 x 240 px Display",0.3 MP Rear Camera,,,1.77
+Tecno Camon 20 Premier,20999,79.0,5000 mAh Battery with 33W Fast Charging,"6.83 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+OPPO Reno 8 House of Dragon Edition,32990,84.0,4500 mAh Battery with 80W Fast Charging,"6.43 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Dimensity
+Motorola Moto E22s,9022,70.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Punch Hole",16 MP + 2 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Xiaomi Redmi A1 Plus (3GB RAM + 32GB),8399,61.0,5000 mAh Battery with 10W Fast Charging,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP + 0.3 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Infinix Hot 20i,9999,64.0,5000 mAh Battery,"6.6 inches, 720 x 1612 px Display with Water Drop Notch",13 MP Dual Rear & 8 MP Front Camera,3,64,Helio
+Tecno Spark 9 (3GB RAM + 64GB),8390,63.0,5000 mAh Battery,"6.6 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",13 MP Dual Rear & 8 MP Front Camera,3,64,Helio
+ZTE Axon 30S,19999,82.0,4200 mAh Battery with 55W Fast Charging,"6.9 inches, 1080 x 2460 px, 120 Hz Display",50 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Honor X6,13999,71.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 5 MP Front Camera,4,64,Helio
+Xiaomi Civi 2,29999,85.0,4500 mAh Battery with 67W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 20 MP + 2 MP Triple Rear & 32 MP + 32 MP Dual Front Camera,8,128,Snapdragon
+TCL Ion X,8990,60.0,3000 mAh Battery with 10W Fast Charging,"6 inches, 720 x 1440 px Display",13 MP Rear & 5 MP Front Camera,3,32,Helio
+Samsung Galaxy Z Fold 4 (12GB RAM + 1TB),163980,78.25824800910125,4400 mAh Battery with 25W Fast Charging,"7.6 inches, 1812 x 2176 px, 120 Hz Display with Punch Hole","Foldable Display, Dual Display",12,,Snapdragon
+Nothing Phone 1 Lite,24990,80.0,5000 mAh Battery with 33W Fast Charging,"6.55 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 12 MP Dual Rear & 16 MP Front Camera,6,128,Snapdragon
+Motorola Moto Edge X30 Pro,59990,78.25824800910125,4450 mAh Battery with 125W Fast Charging,"6.67 inches, 1080 x 2340 px, 144 Hz Display with Punch Hole",200 MP + 50 MP + 12 MP Triple Rear & 60 MP Front Camera,8,128,Snapdragon
+OnePlus Ace Pro,47990,86.0,4800 mAh Battery with 150W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Realme GT 2 Explorer Master Edition,40990,86.0,5000 mAh Battery with 100W Fast Charging,"6.7 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 50 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Samsung Galaxy M35,22999,74.0,6000 mAh Battery with Fast Charging,"6.5 inches, 1080 x 2400 px Display with Water Drop Notch",64 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Octa
+Samsung Galaxy A05,12990,63.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1560 px Display with Water Drop Notch",48 MP + 2 MP Dual Rear & 5 MP Front Camera,4,64,Octa
+Infinix Note 12 Turbo,14999,79.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 2400 x 1080 px Display with Punch Hole",50 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Helio
+POCO F5 GT 5G,42999,86.0,4500 mAh Battery with 150W Fast Charging,"6.67 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 20 MP Front Camera,8,128,Dimensity
+iQOO Z8 5G,14999,78.0,5000 mAh Battery with 18W Fast Charging,"6.58 inches, 1080 x 2412 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,128,Snapdragon
+Vivo Y55 4G,22990,83.0,5000 mAh Battery with 44W Fast Charging,"6.44 inches, 1080 x 2400 px, 120 Hz Display with Water Drop Notch",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Vivo X Fold 5G (12GB RAM + 512GB),118990,78.25824800910125,4600 mAh Battery with 66W Fast Charging,"8.03 inches, 1916 x 2160 px, 120 Hz Display",Foldable Display,12,512,Snapdragon
+Oppo K10 Pro 5G,29990,81.0,5000 mAh Battery with 80W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Tecno Spark 8C,7399,62.0,5000 mAh Battery,"6.6 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",13 MP Dual Rear & 8 MP Front Camera,3,64,Unisoc
+iQOO Z7 5G,17999,80.0,4200 mAh Battery with 55W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Infinix Note 11 (6GB RAM + 128GB),12799,77.0,5000 mAh Battery with 33W Fast Charging,"6.7 inches, 1080 x 2400 px Display with Water Drop Notch",50 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Xiaomi 11i HyperCharge 5G (8GB RAM + 128GB),26999,86.0,4500 mAh Battery with 120W Fast Charging,"6.67 inches, 2400 x 1080 px, 120 Hz Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Dimensity
+Samsung Galaxy F42 5G (8GB RAM + 128GB),22999,82.0,5000 mAh Battery with 15W Fast Charging,"6.6 inches, 1080 x 2408 px, 90 Hz Display with Water Drop Notch",64 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,8,128,Dimensity
+Apple iPhone 13 Pro (1TB),147900,84.0,3095 mAh Battery with Fast Charging,"6.1 inches, 1170 x 2532 px, 120 Hz Display with Large Notch",12 MP + 12 MP + 12 MP Triple Rear & 12 MP Front Camera,6,,Bionic
+Nubia Red Magic 6S 5G,44999,84.0,5050 mAh Battery with 30W Fast Charging,"6.8 inches, 1080 x 2400 px, 165 Hz Display",64 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,8,128,Snapdragon
+Micromax IN 2B (6GB RAM + 64GB),7790,68.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,6,64,Unisoc
+Nokia X60 5G,39990,87.0,6000 mAh Battery with 33W Fast Charging,"6.51 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",200 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Vivo Y12a,9999,65.0,5000 mAh Battery,"6.51 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,3,32,Snapdragon
+Oppo Reno 5A,22990,80.0,4000 mAh Battery with 18W Fast Charging,"6.5 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP Quad Rear & 16 MP Front Camera,6,128,Snapdragon
+Poco F3 GT,32999,79.0,5065 mAh Battery with 67W Fast Charging,"6.67 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Dimensity
+Honor 50,32990,85.0,4300 mAh Battery with 66W Fast Charging,"6.57 inches, 1080 x 2340 px, 120 Hz Display with Punch Hole",108 MP Quad Rear & 32 MP Front Camera,6,128,Snapdragon
+OPPO A54 (6GB RAM + 128GB),14999,74.0,5000 mAh Battery with Fast Charging,"6.51 inches, 1600 x 720 px Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Helio
+Realme 8i,12499,74.0,5000 mAh Battery with 18W Fast Charging,"6.6 inches, 1080 x 2412 px, 120 Hz Display with Punch Hole",50 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,4,64,Helio
+iQOO 7 Legend,39990,84.0,4000 mAh Battery with 66W Fast Charging,"6.62 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",48 MP + 13 MP + 13 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Realme C11 2021,6499,61.0,5000 mAh Battery,"6.52 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,2,32,SC9863A
+Samsung Galaxy A22,18499,76.0,5000 mAh Battery with 15W Fast Charging,"6.4 inches, 720 x 1600 px Display with Water Drop Notch",48 MP Quad Rear & 13 MP Front Camera,6,128,Helio
+Realme GT 5G,30994,85.0,4500 mAh Battery with 65W Fast Charging,"6.43 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Google Pixel 5A,32999,78.0,4620 mAh Battery with 18W Fast Charging,"6.34 inches, 1080 x 2400 px Display with Punch Hole",16 MP + 12.2 MP Dual Rear & 8 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy F12,10499,73.0,6000 mAh Battery with 15W Fast Charging,"6.5 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",48 MP Quad Rear & 8 MP Front Camera,4,64,Exynos
+Samsung Galaxy F41 (6GB RAM + 128GB),19999,82.0,6000 mAh Battery with 15W Fast Charging,"6.4 inches, 1080 x 2340 px Display with Water Drop Notch",64 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,6,128,Exynos
+Samsung Galaxy A21s (6GB RAM + 128GB),17499,75.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Punch Hole",48 MP Quad Rear & 13 MP Front Camera,6,128,Exynos
+Xiaomi Redmi 9A (6GB RAM + 128GB),10990,69.0,5000 mAh Battery,"6.53 inches, 720 x 1600 px Display with Water Drop Notch",13 MP Rear & 5 MP Front Camera,6,128,Helio
+Vivo V20 SE,19000,82.0,4100 mAh Battery with 33W Fast Charging,"6.44 inches, 1080 x 2400 px Display with Water Drop Notch",48 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+OPPO A53 2020 (6GB RAM + 128GB),13990,70.0,5000 mAh Battery with 18W Fast Charging,"6.5 inches, 1600 x 720 px, 90 Hz Display with Punch Hole",13 MP + 2 MP + 2 MP Triple Rear & 16 MP Front Camera,6,128,Snapdragon
+Realme Narzo 20,10499,72.0,6000 mAh Battery with 18W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",48 MP + 8 MP + 2 MP Triple Rear & 8 MP Front Camera,4,64,Helio
+itel Vision 1 (3GB RAM + 32GB),5890,78.25824800910125,4000 mAh Battery,"6.09 inches, 1520 x 720 px Display with Water Drop Notch",8 MP + 0.3 MP Dual Rear & 5 MP Front Camera,3,32,Unisoc
+Realme C11,6490,61.0,5000 mAh Battery,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,2,32,Helio
+Xiaomi Mi 10 5G (8GB RAM + 256GB),54999,88.0,4780 mAh Battery with 30W Fast Charging,"6.67 inches, 1080 x 2340 px, 90 Hz Display with Punch Hole",108 MP Quad Rear & 20 MP Front Camera,8,256,Snapdragon
+Vivo Y21 (2020),9990,65.0,5000 mAh Battery,"6.5 inches, 720 x 1544 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 13 MP Front Camera,4,64,Snapdragon
+OnePlus Z,24999,79.0,4300 mAh Battery with 30W Fast Charging,"6.55 inches, 1080 x 2400 px, 90 Hz Display with Punch Hole",64 MP + 16 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Nokia 5310 Dual Sim,3399,78.25824800910125,"2.4 inches, 240 x 320 px Display",0.3 MP Rear Camera,"Memory Card Supported, upto 32 GB",,,8
+Sharp Aquos R5G,59990,88.0,3730 mAh Battery with Fast Charging,"6.5 inches, 1440 x 3168 px Display with Water Drop Notch",48 MP + 12.2 MP + 12.2 MP Triple Rear & 16 MP Front Camera,12,256,Snapdragon
+Huawei Mate 30 RS Porsche Design,214990,78.25824800910125,4500 mAh Battery with Fast Charging,"6.53 inches, 1176 x 2400 px Display with Large Notch",40 MP Quad Rear & 32 MP Dual Front Camera,12,512,Kirin
+Samsung Galaxy A11,9990,63.0,4000 mAh Battery with 15W Fast Charging,"6.4 inches, 720 x 1560 px Display with Punch Hole",13 MP + 5 MP + 2 MP Triple Rear & 8 MP Front Camera,2,32,Octa
+Realme C2,6999,78.25824800910125,4000 mAh Battery,"6.1 inches, 1560 x 720 px Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 5 MP Front Camera,2,16,Helio
+Huawei Mate X,169000,78.25824800910125,4500 mAh Battery with 55W Fast Charging,"8 inches, 2200 x 2480 px Display",Foldable Display,8,512,Kirin
+Samsung Galaxy A9 Pro (2019),39990,78.0,3400 mAh Battery with Fast Charging,"6.4 inches, 1080 x 2340 px Display with Punch Hole",24 MP + 10 MP + 5 MP Triple Rear & 24 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy A7 (2018),21490,70.0,3300 mAh Battery,"6 inches, 2220 x 1080 px Display",24 MP + 8 MP + 5 MP Triple Rear & 24 MP Front Camera,4,64,Exynos
+Vivo Y55S,13490,78.25824800910125,2730 mAh Battery,"5.2 inches, 720 x 1280 px Display",13 MP Rear & 5 MP Front Camera,3,16,Snapdragon
+Poco C55,7999,70.0,5000 mAh Battery,"6.71 inches, 720 x 1650 px Display with Water Drop Notch",50 MP + Depth Sensor Dual Rear & 5 MP Front Camera,4,64,Helio
+Blackview BV5200 Pro,8990,67.0,5180 mAh Battery with 10W Fast Charging,"6.1 inches, 720 x 1560 px Display with Punch Hole",13 MP Dual Rear & 8 MP Front Camera,4,64,Helio
+Honor X7a,13999,75.0,5000 mAh Battery with 22.5W Fast Charging,"6.75 inches, 720 x 1600 px, 90 Hz Display with Water Drop Notch",50 MP Quad Rear & 8 MP Front Camera,6,128,Helio
+XTouch F40 Flip,1999,78.25824800910125,"32 MB RAM, 32 MB inbuilt",800 mAh Battery,"1.77 inches, 240 x 320 px Display",,,No
+OPPO A58x,13990,72.0,5000 mAh Battery with 10W Fast Charging,"6.56 inches, 720 x 1612 px, 90 Hz Display with Water Drop Notch",13 MP + 2 MP Dual Rear & 8 MP Front Camera,6,128,Dimensity
+Doogee S99,14999,84.0,6000 mAh Battery with 33W Fast Charging,"6.3 inches, 1080 x 2340 px Display with Water Drop Notch",108 MP + 64 MP + 16 MP Triple Rear & 32 MP Front Camera,8,128,Helio
+Lava X3,6999,78.25824800910125,4000 mAh Battery,"6.5 inches, 1600 x 720 px Display with Water Drop Notch",8 MP Dual Rear & 5 MP Front Camera,3,32,Helio
+Motorola Edge 40 Fusion,42990,87.0,4500 mAh Battery with 68W Fast Charging,"6.67 inches, 1080 x 2400 px, 144 Hz Display with Punch Hole",50 MP + 13 MP + 2 MP Triple Rear & 32 MP Front Camera,8,128,Snapdragon
+iKall Z18,6799,61.0,5000 mAh Battery,"6.82 inches, 720 x 1560 px Display with Punch Hole",20 MP Rear & 13 MP Front Camera,4,64,Quad
+Oukitel WP9,25899,72.0,8000 mAh Battery,"5.86 inches, 720 x 1520 px Display with Large Notch",16 MP + 13 MP + 13 MP Triple Rear & 8 MP Front Camera,6,128,Helio
+Xiaomi 14,54999,89.0,5000 mAh Battery with 67W Fast Charging,"6.43 inches, 1440 x 3200 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 32 MP Front Camera,12,256,Snapdragon
+Motorola ThinkPhone,49990,89.0,5000 mAh Battery with 68W Fast Charging,"6.6 inches, 1080 x 2400 px, 144 Hz Display",50 MP + 13 MP + 2 MP Triple Rear & 32 MP + 16 MP Dual Front Camera,8,128,Snapdragon
+Xiaomi Civi 3,32990,86.0,5000 mAh Battery with 80W Fast Charging,"6.7 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",64 MP + 20 MP + 2 MP Triple Rear & 32 MP + 32 MP Dual Front Camera,8,256,Dimensity
+Realme Narzo 50i Prime (4GB RAM + 64GB),8720,64.0,5000 mAh Battery with 10W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",8 MP Rear & 5 MP Front Camera,4,64,Tiger
+Oppo Find X6,69990,89.0,4700 mAh Battery with 120W Fast Charging,"6.73 inches, 1080 x 2400 px, 120 Hz Display with Punch Hole",50 MP + 48 MP + 32 MP Triple Rear & 32 MP Front Camera,8,256,Snapdragon
+itel A23s,4787,78.25824800910125,3020 mAh Battery,"5 inches, 854 x 480 px Display",2 MP Rear Camera,2,32,Spreadtrum
+Google Pixel 8 Pro,70990,80.0,5000 mAh Battery with 67W Fast Charging,"6.73 inches, 1440 x 3120 px, 120 Hz Display with Punch Hole",50 MP + 50 MP + 50 MP Triple Rear & 12 MP Front Camera,12,256,Google
+Vivo X Fold 2,119990,78.25824800910125,4800 mAh Battery with 66W Fast Charging,"8.03 inches, 1916 x 2160 px, 120 Hz Display",Foldable Display,12,256,Snapdragon
+Motorola Moto Edge S30 Pro,34990,83.0,5000 mAh Battery with 68.2W Fast Charging,"6.67 inches, 1080 x 2460 px, 120 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,128,Snapdragon
+Honor X8 5G,14990,75.0,5000 mAh Battery with 22.5W Fast Charging,"6.5 inches, 720 x 1600 px Display with Water Drop Notch",48 MP + 2 MP + Depth Sensor Triple Rear & 8 MP Front Camera,6,128,Snapdragon
+POCO X4 GT 5G (8GB RAM + 256GB),28990,85.0,5080 mAh Battery with 67W Fast Charging,"6.6 inches, 1080 x 2460 px, 144 Hz Display with Punch Hole",64 MP + 8 MP + 2 MP Triple Rear & 16 MP Front Camera,8,256,Dimensity
+Motorola Moto G91 5G,19990,80.0,5000 mAh Battery with Fast Charging,"6.8 inches, 1080 x 2400 px Display with Punch Hole",108 MP + 8 MP + 2 MP Triple Rear & 32 MP Front Camera,6,128,Snapdragon
+Samsung Galaxy M52s 5G,24990,74.0,5000 mAh Battery with Fast Charging,"6.5 inches, 1080 x 2400 px Display with Water Drop Notch",64 MP + 8 MP + 5 MP Triple Rear & 32 MP Front Camera,8,128,Octa
